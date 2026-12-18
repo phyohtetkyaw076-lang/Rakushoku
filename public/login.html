@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#087e86">
+  <title>Log in | 楽食 Rakushoku</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    :root{--auth-white:#fff;--auth-glass:rgba(224,250,247,.20);--auth-border:rgba(255,255,255,.62);--auth-ink:#f8ffff;--auth-green:#20c879;--auth-deep:#087d83}
+    *{box-sizing:border-box}
+    body.auth-body{margin:0;min-height:100vh;color:var(--auth-ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#087b84}
+    .auth-scene{position:relative;isolation:isolate;min-height:100svh;display:grid;place-items:center;padding:34px clamp(16px,5vw,76px);overflow:hidden}
+    .auth-scene:before{content:"";position:absolute;inset:0;z-index:-2;background:url('/images/login-beach.png') center 53%/cover no-repeat;transform:scale(1.015)}
+    .auth-scene:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,rgba(0,90,99,.42),rgba(3,86,94,.18) 48%,rgba(6,49,67,.35))}
+    .auth-shell{width:min(100%,1260px);min-height:min(850px,calc(100svh - 68px));padding:18px 20px 28px;border:1px solid var(--auth-border);border-radius:34px;background:rgba(222,249,246,.19);box-shadow:0 24px 80px rgba(0,34,43,.22);backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);display:flex;flex-direction:column}
+    .auth-nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 20px;border:1px solid rgba(255,255,255,.82);border-radius:28px;background:rgba(201,247,242,.13)}
+    .auth-nav-group{display:flex;align-items:center;gap:14px}.auth-nav a{color:#fff;text-decoration:none;font-size:17px;letter-spacing:.01em;padding:12px 24px;border-radius:28px;background:rgba(41,194,171,.31);transition:background .2s,transform .2s}.auth-nav a:hover{background:rgba(34,203,163,.56);transform:translateY(-1px)}
+    .auth-main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(390px,.98fr);align-items:center;gap:clamp(24px,5vw,76px);padding:26px clamp(12px,3vw,42px)}
+    .auth-brand{max-width:520px;padding:20px 0 30px 12px;text-shadow:0 3px 24px rgba(0,40,45,.22)}
+    .auth-brand-mark{font-size:15px;letter-spacing:.34em;font-weight:800;margin-bottom:22px;color:#e3fffa}.auth-brand h1{font-size:clamp(48px,6vw,78px);line-height:.99;letter-spacing:-.045em;margin:0 0 18px;font-weight:650}.auth-brand h1 span{display:block}.auth-brand p{font-family:Georgia,serif;font-style:italic;font-size:clamp(20px,2.4vw,29px);margin:0;color:#f4fffc}
+    .auth-card{width:100%;max-width:590px;justify-self:end;padding:28px clamp(22px,3vw,44px) 26px;border:1px solid rgba(255,255,255,.52);border-radius:30px;background:rgba(205,244,241,.27);box-shadow:0 18px 60px rgba(0,49,57,.18);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+    .auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:0 auto 30px;max-width:440px;border-bottom:1px solid rgba(255,255,255,.35)}
+    .auth-tabs button{position:relative;padding:12px 10px 17px;border:0;background:transparent;color:rgba(255,255,255,.72);font-size:clamp(20px,2.5vw,29px);font-weight:400;cursor:pointer}
+    .auth-tabs button.active{color:#fff}.auth-tabs button.active:after{content:"";position:absolute;left:8%;right:8%;bottom:-1px;height:2px;background:#fff}
+    .auth-card form{display:grid;gap:18px}.auth-field{position:relative;display:block}.auth-field input{width:100%;height:76px;padding:0 64px 0 24px;border:1px solid rgba(255,255,255,.30);border-radius:25px;background:rgba(231,255,252,.18);color:#fff;font-size:19px;outline:none;box-shadow:inset 0 1px 8px rgba(0,60,67,.08);transition:border-color .2s,background .2s}.auth-field input::placeholder{color:rgba(255,255,255,.86)}.auth-field input:focus{border-color:#fff;background:rgba(231,255,252,.25)}
+    .auth-field-icon{position:absolute;right:23px;top:50%;transform:translateY(-50%);width:27px;height:27px;color:#f4fffc;pointer-events:none}.auth-password-toggle{position:absolute;right:18px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:white;cursor:pointer;padding:6px}.auth-password-toggle svg{width:25px;height:25px}
+    .auth-submit{justify-self:center;min-width:190px;margin-top:6px;padding:15px 30px;border:0;border-radius:30px;background:var(--auth-green);color:white;font-size:19px;font-weight:750;cursor:pointer;box-shadow:0 8px 22px rgba(0,130,83,.22);transition:transform .2s,filter .2s}.auth-submit:hover{transform:translateY(-2px);filter:brightness(1.06)}.auth-submit:disabled{opacity:.65;cursor:wait}
+    .auth-foot{display:flex;justify-content:flex-end;margin:34px 6px 0}.auth-foot a{color:#fff;text-decoration:none;font-size:14px}.auth-foot a:hover{text-decoration:underline}
+    .auth-note{min-height:20px;margin:12px 0 0;color:#e8fff5;font-size:13px;text-align:center}.auth-card form[hidden]{display:none!important}.auth-back-mobile{display:none}
+    @media(max-width:850px){.auth-scene{padding:16px}.auth-shell{min-height:calc(100svh - 32px);padding:12px;border-radius:25px}.auth-nav{height:64px;padding:0 10px;border-radius:20px}.auth-nav a{font-size:14px;padding:10px 15px}.auth-main{grid-template-columns:1fr;gap:14px;padding:18px 8px}.auth-brand{max-width:none;text-align:center;padding:12px 0 4px}.auth-brand-mark{margin-bottom:8px;font-size:11px}.auth-brand h1{font-size:clamp(36px,8vw,54px);margin-bottom:7px}.auth-brand p{font-size:19px}.auth-card{justify-self:center;max-width:560px;padding:22px 20px}.auth-tabs{margin-bottom:22px}.auth-field input{height:64px;font-size:16px}.auth-foot{margin-top:22px}}
+    @media(max-width:480px){.auth-nav{height:auto;min-height:58px}.auth-nav-group{gap:6px}.auth-nav a{font-size:12px;padding:9px 11px}.auth-nav .auth-contact{display:none}.auth-card{padding:20px 15px;border-radius:22px}.auth-tabs button{font-size:20px}.auth-field input{height:58px;padding-left:17px;border-radius:18px}.auth-submit{min-width:160px;font-size:16px}.auth-brand h1{font-size:38px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body class="auth-body">
+  <main class="auth-scene">
+    <section class="auth-shell" aria-label="Rakushoku member login">
+      <nav class="auth-nav" aria-label="Main navigation">
+        <div class="auth-nav-group"><a href="/">Home</a><a href="/#about">About</a></div>
+        <div class="auth-nav-group"><a href="/login.html" aria-current="page">Log in</a><a class="auth-contact" href="/#contact">Contact us</a></div>
+      </nav>
+      <div class="auth-main">
+        <section class="auth-brand">
+          <div class="auth-brand-mark">楽食 · RAKUSHOKU</div>
+          <h1><span>Discover</span><span>Your Taste</span></h1>
+          <p>Find your next favorite dish.</p>
+        </section>
+        <section class="auth-card" aria-label="Login and sign up">
+          <div class="auth-tabs" role="tablist" aria-label="Account access">
+            <button class="active" data-tab="login" type="button" role="tab" aria-selected="true">Log in</button>
+            <button data-tab="register" type="button" role="tab" aria-selected="false">Sign up</button>
+          </div>
+          <form id="loginForm" autocomplete="on">
+            <label class="auth-field"><input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="Enter email address" aria-label="Email address"><svg class="auth-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></label>
+            <label class="auth-field"><input id="loginPassword" name="password" type="password" autocomplete="current-password" required minlength="8" maxlength="128" placeholder="Enter password" aria-label="Password"><button class="auth-password-toggle" type="button" data-toggle-password="loginPassword" aria-label="Show password"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></label>
+            <button class="auth-submit" type="submit">Log in</button>
+          </form>
+          <form id="registerForm" autocomplete="on" hidden>
+            <label class="auth-field"><input name="name" autocomplete="name" required minlength="2" maxlength="60" placeholder="Enter your name" aria-label="Your name"><svg class="auth-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></label>
+            <label class="auth-field"><input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="Enter email address" aria-label="Email address"><svg class="auth-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></label>
+            <label class="auth-field"><input id="registerPassword" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="128" placeholder="Create password (8+ characters)" aria-label="Create password"><button class="auth-password-toggle" type="button" data-toggle-password="registerPassword" aria-label="Show password"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></label>
+            <button class="auth-submit" type="submit">Create account</button>
+          </form>
+          <p id="authMessage" class="auth-note" role="status" aria-live="polite"></p>
+          <div class="auth-foot"><a href="#forgot-password" id="forgotPasswordLink">Forgot password?</a></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script src="/account-pages.js" defer></script>
+  <script>
+    document.addEventListener('click', event => {
+      const toggle = event.target.closest('[data-toggle-password]');
+      if (toggle) {
+        const field = document.getElementById(toggle.dataset.togglePassword);
+        if (field) { field.type = field.type === 'password' ? 'text' : 'password'; toggle.setAttribute('aria-label', field.type === 'password' ? 'Show password' : 'Hide password'); }
+      }
+      if (event.target.closest('#forgotPasswordLink')) {
+        event.preventDefault();
+        const note = document.getElementById('authMessage');
+        note.textContent = 'Password reset is not enabled yet. Please contact the site administrator.';
+      }
+    });
+  </script>
+</body>
+</html>

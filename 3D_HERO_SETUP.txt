@@ -1,0 +1,24 @@
+楽食 - 3D Hero Viewer update
+
+WHAT CHANGED
+- public/index.html: replaced the static hero emoji with an interactive <model-viewer>.
+- public/style.css: added responsive 3D hero layout and orbit styling.
+- Restaurant search, weather, API, and app.js were not changed.
+
+IMPORTANT: ADD YOUR 3D MODEL
+The viewer expects this file:
+  public/models/hero-ramen.glb
+
+Create the public/models folder if it does not exist, then put a real GLB 3D ramen model there.
+A PNG/JPG image cannot be converted into a true rotatable 3D model by renaming it.
+Until the GLB is added, the ramen emoji remains as a visual fallback.
+
+HOW TO USE
+1. Extract this ZIP.
+2. Copy the updated public/index.html and public/style.css into your project, replacing those two files.
+3. Add your 3D model as public/models/hero-ramen.glb.
+4. Start the app with npm start and open the site.
+5. Drag the model to rotate; use mouse wheel or pinch to zoom.
+
+The model-viewer library is loaded from Google's CDN, so an internet connection is required.
+The ZIP intentionally excludes .env and node_modules. Keep your existing .env and node_modules.

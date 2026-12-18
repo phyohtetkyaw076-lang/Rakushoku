@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#392a70"><meta name="description" content="天気・季節・好みに合わせて、今日のごはんと近くのお店を見つける日本のフードガイド。">
+<title>楽食 Rakushoku | Japanese Food Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Noto+Serif+JP:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="rakushoku-dark-ui">
+<header class="rk-header">
+ <a class="rk-brand" href="#" aria-label="Rakushoku home"><span class="rk-brand-icon">楽食</span><span class="rk-brand-text"><strong>Rakushoku</strong><small>JAPANESE FOOD GUIDE</small></span></a>
+ <button class="rk-mobile-menu" id="mobileMenuButton" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+ <nav class="rk-nav" id="mainNavigation" aria-label="Main navigation">
+  <a class="active" href="#">Home</a><a href="#dailyRecommendation">Recipes</a><a href="#search-panel">Restaurants</a><a href="#weatherCard">Weather Food</a><a href="#about-rakushoku">About</a>
+ </nav>
+ <div class="rk-header-actions"><button class="rk-search-icon" id="headerSearchButton" type="button" aria-label="Search">⌕</button><button class="rk-account" id="accountOpenButton" type="button">♙ <span>My Account</span>⌄</button></div>
+</header>
+<aside class="rk-sidebar" aria-label="Quick navigation">
+ <a class="selected" href="#">⌂<span>Home</span></a><a href="#dailyRecommendation">♨<span>Recipes</span></a><a href="#search-panel">⌖<span>Restaurants</span></a><a href="#weatherCard">☼<span>Weather Food</span></a><a href="#dailyRecommendation">♡<span>Favorites</span></a>
+</aside>
+<main class="rk-main">
+<section class="rk-hero">
+ <div class="rk-hero-copy">
+  <div class="rk-kicker">✦ SEASONAL TASTE OF JAPAN</div>
+  <div class="rk-kanji">楽食</div><div class="rk-brand-line">Rakushoku</div>
+  <h1>今日のごはんに、<br>AIがぴったりの一品を。</h1>
+  <p>AI-powered food recommendations<br>for your day, based on weather, season, and your taste.</p>
+  <div class="rk-hero-search"><span>⌕</span><input id="foodSearchInput" type="search" placeholder="今日は何を食べたい？"><button id="heroFindFoodButton" type="button">探す →</button></div>
+  <div class="rk-hero-tags"><span>☀ 天気で選ぶ</span><span>🌿 季節で選ぶ</span><span>￥ 予算で選ぶ</span><span>♨ おまかせ</span></div>
+  <a class="rk-cta" href="#dailyRecommendation">おすすめを見る <b>→</b></a>
+ </div>
+ <div class="rk-hero-visual">
+  <div class="rk-number number-one">01</div><div class="rk-number number-two">02</div><div class="rk-number number-three">03</div>
+  <div class="rk-back-food" id="heroBackFood"><img id="heroBackImage" src="/images/food-placeholder.svg" alt="Today's recommended food"></div>
+  <article class="rk-feature-food"><div class="rk-ai-pill">🤖 AIおすすめ <small id="heroSlideDate">今日のおすすめ</small></div><img id="heroFoodImage" src="/images/food-placeholder.svg" alt="Today's AI food recommendation"><div class="rk-feature-info"><div><h2 id="heroFoodName">今日のおすすめ</h2><p id="heroFoodDescription">今日の気分にぴったり。心も体も温まる一杯。</p></div><div class="rk-weather-mini"><span class="weather-icon">🌤️</span><strong id="heroWeatherLabel">天気を確認中</strong><small id="heroWeatherDesc">現在地を設定してください</small></div></div><div class="rk-hero-carousel-controls"><button type="button" id="heroPrev" aria-label="Previous recommendation">‹</button><span id="heroSlideCount">01 / 03</span><button type="button" id="heroNext" aria-label="Next recommendation">›</button><a href="#dailyRecommendation">詳しく見る →</a></div></article>
+  <div class="rk-petal petal-one">✿</div><div class="rk-petal petal-two">✿</div>
+ </div>
+</section>
+<section class="rk-daily" id="dailyRecommendation">
+ <div class="rk-section-head"><div><span class="rk-section-kicker">✦ AI DAILY MENU</span><h2>AIのおすすめメニュー <small>今日の条件に合わせたおすすめ料理</small></h2></div><button class="rk-red-button" id="recommendButton" type="button"><span>今日のおすすめを見る</span><b>✦</b></button></div>
+ <div class="rk-food-shortcuts">
+  <a class="rk-food-tile" href="#dailyRecommendation"><img src="/images/food-ramen.jpg" alt="ラーメン"><span><b>ラーメン</b><small>🍜 あたたまる一杯</small></span></a>
+  <a class="rk-food-tile" href="#dailyRecommendation"><img src="/images/food-curry.jpg" alt="カレーライス"><span><b>カレー</b><small>🍛 定番の人気メニュー</small></span></a>
+  <a class="rk-food-tile" href="#dailyRecommendation"><img src="/images/food-sushi.jpg" alt="寿司"><span><b>寿司</b><small>🍣 新鮮な味わい</small></span></a>
+  <a class="rk-food-tile" href="#dailyRecommendation"><img src="/images/food-takoyaki.jpg" alt="たこ焼き"><span><b>たこ焼き</b><small>🐙 大阪のソウルフード</small></span></a>
+ </div>
+ <div class="rk-date-line" id="dailyDate"></div><div id="recommendationStatus" class="recommendation-status" aria-live="polite">今日のおすすめを準備しています…</div><div id="recommendationCard" class="recommendation-card"></div>
+</section>
+<section class="rk-food-assistant" id="foodAssistant">
+ <div class="assistant-heading"><span class="rk-section-kicker">✦ RAKUSHOKU AI FOOD ASSISTANT</span><h2>食べたい気分を、AIに相談。</h2><p>食べたいもの・気分・予算を自由に入力してください。おすすめ料理を一緒に考えます。</p></div>
+ <div class="assistant-panel"><div class="assistant-welcome"><span>🤖</span><div><strong>楽食 AI フードアシスタント</strong><small>日本語・မြန်မာဘာသာ で相談できます</small></div></div><div id="foodAssistantMessages" class="assistant-messages" aria-live="polite"><div class="assistant-message assistant-reply">こんにちは！「今日は温かいものが食べたい」「安くてお腹いっぱいになりたい」など、自由に話しかけてください。</div></div><form id="foodAssistantForm" class="assistant-input-row"><input id="foodAssistantInput" maxlength="500" required placeholder="例：今日は温かくて、安い料理が食べたい"><button type="submit" id="foodAssistantSend">AIに相談する →</button></form><small class="assistant-footnote">※ AIの提案です。アレルギーや食材の制限がある場合は必ず確認してください。</small></div>
+</section>
+<section class="rk-overview" id="weatherCard"><div class="rk-weather-panel"><span class="rk-section-kicker">LOCAL WEATHER</span><div class="rk-weather-row"><span class="weather-icon">🌤️</span><div><strong id="weatherTitle">天気を確認しています</strong><p id="weatherText">位置情報を取得すると、今日の天気が表示されます。</p></div></div><button class="rk-outline-button" id="refreshLocation" type="button">現在地を更新 ↻</button></div></section>
+<section class="rk-search-section" id="search-panel">
+ <div class="rk-search-heading"><div><span class="rk-section-kicker">02 / FIND YOUR PLACE</span><h2>おいしいお店を、<em>見つけよう。</em></h2><p>行きたいエリアと好きなジャンルから、近くのお店を探せます。</p></div><div class="rk-search-deco">食</div></div>
+ <div class="rk-search-box"><div class="rk-search-field"><span>⌕</span><label class="sr-only" for="placeInput">場所を入力</label><input id="placeInput" type="search" placeholder="駅名・エリア名を入力（例：梅田、三宮）"><button id="placeSearch" type="button">エリアを検索</button></div><button class="rk-gps-button" id="gpsButton" type="button">⌖ 現在地から探す</button></div>
+ <div id="placeResults" class="place-results"></div><div class="rk-filter-area"><div class="rk-filter-title"><b>食べたいジャンル</b><span>CHOOSE YOUR TASTE</span></div>
+ <div class="chips" id="categoryChips"><button class="chip active" data-category="all" type="button">すべて</button><button class="chip" data-category="ramen" type="button">🍜 ラーメン</button><button class="chip" data-category="sushi" type="button">🍣 寿司</button><button class="chip" data-category="curry" type="button">🍛 カレー</button><button class="chip" data-category="yakiniku" type="button">🥩 焼肉</button><button class="chip" data-category="cafe" type="button">☕ カフェ</button><button class="chip" data-category="fast_food" type="button">🍔 ファストフード</button></div><div class="custom-restaurant-search"><label for="restaurantKeyword">リストにない料理・ジャンルも検索できます</label><div class="custom-search-row"><input id="restaurantKeyword" type="search" maxlength="40" placeholder="例：たこ焼き、韓国料理、うどん、ベトナム料理"><button id="customRestaurantSearch" type="button">入力した言葉で探す</button></div><small>入力したキーワードに関連する近くのお店を検索します。</small></div>
+ <div class="rk-search-bottom"><label for="radiusSelect">検索範囲 <select id="radiusSelect"><option value="1000">1 km</option><option value="2000" selected>2 km</option><option value="3000">3 km</option><option value="5000">5 km</option></select></label><button class="rk-red-button" id="searchButton" type="button"><span>この条件でお店を探す</span><b>→</b></button></div><p class="rk-search-note">※ お店の情報は OpenStreetMap の登録データを利用します。</p></div>
+</section>
+<section class="rk-results-section"><div class="rk-results-head"><div><span class="rk-section-kicker">03 / LOCAL FAVORITES</span><h2>近くのおすすめ <em>レストラン</em></h2></div><span id="resultCount" class="result-count">まだ検索していません</span></div><div id="status" class="status">場所を選んで「お店を探す」を押してください。</div><div id="restaurantGrid" class="restaurant-grid"></div></section>
+<div class="account-modal" id="accountModal" hidden>
+ <div class="account-backdrop" data-account-close></div>
+ <section class="account-panel" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+  <button class="account-close" type="button" data-account-close aria-label="Close">×</button>
+  <div class="account-brand-mark">楽食</div>
+  <p class="account-eyebrow">RAKUSHOKU MEMBER</p>
+  <h2 id="accountTitle">My Account</h2>
+  <div id="accountAuthView">
+   <p class="account-page-link"><a href="/login.html">Open full login page →</a></p>
+   <div class="account-tabs"><button type="button" class="active" data-auth-tab="login">Login</button><button type="button" data-auth-tab="register">Create account</button></div>
+   <form id="accountLoginForm" class="account-form">
+    <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required minlength="8" maxlength="128" placeholder="At least 8 characters"></label>
+    <button class="account-submit" type="submit">Login</button>
+   </form>
+   <form id="accountRegisterForm" class="account-form" hidden>
+    <label>Your name<input name="name" type="text" autocomplete="name" required minlength="2" maxlength="60" placeholder="Your name"></label>
+    <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label>
+    <label>Password<input name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="128" placeholder="At least 8 characters"></label>
+    <small class="account-hint">Use at least 8 characters.</small>
+    <button class="account-submit" type="submit">Create account</button>
+   </form>
+  </div>
+  <div id="accountProfileView" hidden>
+   <p class="account-page-link"><a href="/account.html">Open full account page →</a></p>
+   <div class="account-avatar-wrap">
+    <img class="account-avatar-photo" id="accountAvatarPhoto" alt="Profile photo" hidden>
+    <div class="account-avatar" id="accountAvatar">楽</div>
+   </div>
+   <label class="account-photo-upload">Change profile photo<input id="accountAvatarInput" type="file" accept="image/png,image/jpeg,image/webp"></label>
+   <p class="account-hint">JPG / PNG / WebP · 2MB max</p>
+   <p class="account-signed-in">You are signed in</p>
+   <form id="accountProfileForm" class="account-form">
+    <label>Name<input name="name" id="accountProfileName" required minlength="2" maxlength="60"></label>
+    <label>Email address<input id="accountProfileEmail" type="email" disabled></label>
+    <button class="account-submit" type="submit">Save profile</button>
+   </form>
+   <form id="accountPasswordForm" class="account-form account-password-form">
+    <h3>Change password</h3>
+    <label>Current password<input name="currentPassword" type="password" required minlength="8"></label>
+    <label>New password<input name="newPassword" type="password" required minlength="8" maxlength="128"></label>
+    <button class="account-secondary" type="submit">Update password</button>
+   </form>
+   <section class="account-favorites">
+    <h3>お気に入りの料理</h3>
+    <form id="favoriteFoodForm" class="account-favorite-search">
+     <input name="nameJa" required placeholder="例：親子丼">
+     <button type="submit">料理を保存</button>
+    </form>
+    <div id="favoriteFoodsList" class="account-favorite-list"></div>
+    <h3>お気に入りのお店</h3>
+    <form id="favoritePlaceSearchForm" class="account-favorite-search">
+     <input name="query" required placeholder="店名・エリアで検索（例：大阪 ラーメン）">
+     <button type="submit">Google Mapsで検索</button>
+    </form>
+    <div id="favoritePlaceResults" class="account-favorite-list"></div>
+    <div id="favoritePlacesList" class="account-favorite-list"></div>
+   </section>
+   <button id="accountLogoutButton" class="account-logout" type="button">Log out</button>
+  </div>
+  <p id="accountMessage" class="account-message" role="status" aria-live="polite"></p>
+  <p class="account-privacy">Your account is stored securely in the app's local SQLite database.</p>
+ </section>
+</div>
+<div class="food-modal" id="foodModal" hidden><div class="food-modal-backdrop" data-close-food></div><article class="food-modal-panel" role="dialog" aria-modal="true" aria-labelledby="foodModalTitle"><button class="food-modal-close" type="button" data-close-food aria-label="Close">×</button><div id="foodModalContent"></div></article></div>
+<footer id="about-rakushoku"><div class="rk-footer-brand">楽食 <span>Rakushoku</span></div><p>今日のごはんに、小さな感動を。</p><small>Japanese Food Guide · Map data © OpenStreetMap contributors</small></footer>
+</main><script src="/account.js" defer></script><script src="/app.js" defer></script><script src="/design.js" defer></script>
+</body></html>

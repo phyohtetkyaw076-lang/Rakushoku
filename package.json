@@ -1,0 +1,23 @@
+{
+  "name": "rakushoku-food-guide",
+  "version": "3.14.0",
+  "private": true,
+  "type": "module",
+  "description": "Rakushoku Food Guide with keyless image search, accurate weather fallback, and member accounts",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "mcp": "node mcp-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.5.0",
+    "express": "^5.3.0",
+    "npm": "^12.2.3",
+    "start": "^5.1.0",
+    "zod": "^3.25.76"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

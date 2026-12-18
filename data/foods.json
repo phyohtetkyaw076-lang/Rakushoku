@@ -1,0 +1,457 @@
+[
+  {
+    "id": "teriyaki-chicken",
+    "name": "Teriyaki Chicken Bowl",
+    "nameJa": "照り焼きチキン丼",
+    "description": "甘辛い照り焼きソースを絡めた鶏肉をご飯にのせた、満足感のある日本の丼料理です。",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "weather": [
+      "clear",
+      "cloudy",
+      "rainy",
+      "snowy"
+    ],
+    "minutes": 20,
+    "calories": 650,
+    "budget": 750,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=85",
+    "emoji": "🍗",
+    "ingredients": [
+      {
+        "name": "鶏もも肉",
+        "amount": "150 g"
+      },
+      {
+        "name": "ご飯",
+        "amount": "200 g"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "ブロッコリー",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "鶏肉を食べやすい大きさに切ります。",
+      "フライパンで鶏肉の両面を焼き、中まで十分に火を通します。",
+      "醤油、みりん、砂糖を加えて煮絡めます。",
+      "ご飯に盛り付け、ブロッコリーを添えます。"
+    ],
+    "reason": "たんぱく質を含む鶏肉とご飯で、昼食・夕食に取り入れやすい一品です。"
+  },
+  {
+    "id": "kitsune-udon",
+    "name": "Kitsune Udon",
+    "nameJa": "きつねうどん",
+    "description": "だしの効いた温かいつゆと甘く煮た油揚げを楽しむ、やさしい味のうどんです。",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "weather": [
+      "rainy",
+      "snowy",
+      "cloudy"
+    ],
+    "minutes": 15,
+    "calories": 430,
+    "budget": 500,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=900&q=85",
+    "emoji": "🍜",
+    "ingredients": [
+      {
+        "name": "冷凍うどん",
+        "amount": "1玉"
+      },
+      {
+        "name": "油揚げ",
+        "amount": "1枚"
+      },
+      {
+        "name": "めんつゆ",
+        "amount": "表示に合わせた量"
+      },
+      {
+        "name": "水",
+        "amount": "適量"
+      },
+      {
+        "name": "ねぎ",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "油揚げを熱湯に通して油抜きし、食べやすく切ります。",
+      "鍋にめんつゆと水を入れて温め、油揚げを煮ます。",
+      "別の鍋または電子レンジでうどんを温めます。",
+      "器にうどんを入れ、つゆと油揚げ、ねぎをのせます。"
+    ],
+    "reason": "寒い日や雨の日に食べやすい、温かい麺料理です。"
+  },
+  {
+    "id": "salmon-teishoku",
+    "name": "Grilled Salmon Set",
+    "nameJa": "鮭の塩焼き定食",
+    "description": "焼き鮭、ご飯、味噌汁などを組み合わせた日本の定番定食です。",
+    "mealTypes": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "weather": [
+      "clear",
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": 560,
+    "budget": 800,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=85",
+    "emoji": "🐟",
+    "ingredients": [
+      {
+        "name": "鮭",
+        "amount": "1切れ"
+      },
+      {
+        "name": "ご飯",
+        "amount": "150 g"
+      },
+      {
+        "name": "味噌汁",
+        "amount": "1杯"
+      },
+      {
+        "name": "漬物",
+        "amount": "適量"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "鮭の表面に軽く塩を振ります。",
+      "グリルまたはフライパンで両面を焼き、中まで火を通します。",
+      "ご飯と味噌汁を用意します。",
+      "鮭、 ご飯、味噌汁、漬物を一緒に盛り付けます。"
+    ],
+    "reason": "朝食にも昼食にも合わせやすい、魚を使った定番メニューです。"
+  },
+  {
+    "id": "oyakodon",
+    "name": "Oyakodon",
+    "nameJa": "親子丼",
+    "description": "鶏肉と玉ねぎをだしで煮て卵でとじ、ご飯にのせた日本の丼料理です。",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "weather": [
+      "clear",
+      "cloudy",
+      "rainy"
+    ],
+    "minutes": 18,
+    "calories": 620,
+    "budget": 650,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900&q=85",
+    "emoji": "🍚",
+    "ingredients": [
+      {
+        "name": "鶏もも肉",
+        "amount": "100 g"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/4個"
+      },
+      {
+        "name": "ご飯",
+        "amount": "200 g"
+      },
+      {
+        "name": "めんつゆ",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "鶏肉を一口大、玉ねぎを薄切りにします。",
+      "鍋にめんつゆと水、玉ねぎ、鶏肉を入れて煮ます。",
+      "鶏肉に十分火が通ったら溶き卵を回し入れます。",
+      "卵が好みの固さになったらご飯にのせます。"
+    ],
+    "reason": "短時間で作りやすく、忙しい日の昼食・夕食に向いています。"
+  },
+  {
+    "id": "vegetable-curry",
+    "name": "Japanese Vegetable Curry",
+    "nameJa": "野菜カレー",
+    "description": "野菜をたっぷり使った、日本の家庭で親しまれているカレーライスです。",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "weather": [
+      "rainy",
+      "cloudy",
+      "clear",
+      "snowy"
+    ],
+    "minutes": 30,
+    "calories": 590,
+    "budget": 600,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=900&q=85",
+    "emoji": "🍛",
+    "ingredients": [
+      {
+        "name": "ご飯",
+        "amount": "200 g"
+      },
+      {
+        "name": "カレールー",
+        "amount": "1皿分"
+      },
+      {
+        "name": "にんじん",
+        "amount": "1/4本"
+      },
+      {
+        "name": "じゃがいも",
+        "amount": "1/2個"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/4個"
+      },
+      {
+        "name": "水",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "野菜を食べやすい大きさに切ります。",
+      "鍋で玉ねぎ、にんじん、じゃがいもを炒めます。",
+      "水を加えて野菜が柔らかくなるまで煮ます。",
+      "火を止めてカレールーを溶かし、弱火でとろみが出るまで煮ます。",
+      "ご飯にかけて盛り付けます。"
+    ],
+    "reason": "野菜を取り入れやすく、作り置きにも便利なメニューです。"
+  },
+  {
+    "id": "tamago-sandwich",
+    "name": "Japanese Egg Sandwich",
+    "nameJa": "たまごサンド",
+    "description": "ゆで卵をつぶしてマヨネーズなどで味付けし、食パンにはさんだ手軽な軽食です。",
+    "mealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "weather": [
+      "clear",
+      "cloudy",
+      "rainy"
+    ],
+    "minutes": 12,
+    "calories": 380,
+    "budget": 350,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=900&q=85",
+    "emoji": "🥪",
+    "ingredients": [
+      {
+        "name": "食パン",
+        "amount": "2枚"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "塩・こしょう",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "卵を沸騰した湯で約10分ゆでます。",
+      "殻をむいて卵をつぶし、マヨネーズ、塩、こしょうを混ぜます。",
+      "食パンに卵フィリングを広げます。",
+      "もう1枚のパンを重ね、食べやすく切ります。"
+    ],
+    "reason": "忙しい朝でも準備しやすい、手軽な朝食・昼食です。"
+  },
+  {
+    "id": "miso-soup-set",
+    "name": "Rice and Miso Soup Set",
+    "nameJa": "ご飯と味噌汁の朝食",
+    "description": "ご飯と味噌汁を中心に、卵や納豆などを添えるシンプルな和朝食です。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "clear",
+      "cloudy",
+      "rainy",
+      "snowy"
+    ],
+    "minutes": 10,
+    "calories": 420,
+    "budget": 400,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=900&q=85",
+    "emoji": "🍲",
+    "ingredients": [
+      {
+        "name": "ご飯",
+        "amount": "150 g"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "豆腐",
+        "amount": "適量"
+      },
+      {
+        "name": "わかめ",
+        "amount": "適量"
+      },
+      {
+        "name": "だし",
+        "amount": "200 ml"
+      },
+      {
+        "name": "納豆または卵",
+        "amount": "1人分"
+      }
+    ],
+    "steps": [
+      "鍋でだしを温め、豆腐とわかめを入れます。",
+      "火を弱めて味噌を溶き入れます。",
+      "ご飯を温め、納豆または卵を用意します。",
+      "器に盛り付けて完成です。"
+    ],
+    "reason": "朝に短時間で用意しやすい、温かい和食の組み合わせです。"
+  },
+  {
+    "id": "zaru-soba",
+    "name": "Zaru Soba",
+    "nameJa": "ざるそば",
+    "description": "冷たいそばをつゆにつけて食べる、さっぱりした日本の麺料理です。",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 12,
+    "calories": 390,
+    "budget": 450,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1555126634-323283e090fa?w=900&q=85",
+    "emoji": "🥢",
+    "ingredients": [
+      {
+        "name": "そば",
+        "amount": "1束"
+      },
+      {
+        "name": "めんつゆ",
+        "amount": "適量"
+      },
+      {
+        "name": "ねぎ",
+        "amount": "適量"
+      },
+      {
+        "name": "わさび",
+        "amount": "お好みで"
+      }
+    ],
+    "steps": [
+      "そばを袋の表示時間どおりにゆでます。",
+      "冷水でしっかり洗い、ぬめりを取ります。",
+      "水気を切って器に盛ります。",
+      "めんつゆ、ねぎ、わさびを添えます。"
+    ],
+    "reason": "暑い日やさっぱりしたものを食べたい日におすすめです。"
+  },
+  {
+    "id": "chicken-soup",
+    "name": "Chicken Vegetable Soup",
+    "nameJa": "鶏肉と野菜のスープ",
+    "description": "鶏肉と野菜を煮込んだ、体が温まるシンプルなスープです。",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "weather": [
+      "rainy",
+      "snowy",
+      "cloudy"
+    ],
+    "minutes": 25,
+    "calories": 330,
+    "budget": 550,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=900&q=85",
+    "emoji": "🥣",
+    "ingredients": [
+      {
+        "name": "鶏むね肉",
+        "amount": "100 g"
+      },
+      {
+        "name": "キャベツ",
+        "amount": "適量"
+      },
+      {
+        "name": "にんじん",
+        "amount": "1/4本"
+      },
+      {
+        "name": "コンソメ",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "水",
+        "amount": "300 ml"
+      }
+    ],
+    "steps": [
+      "鶏肉と野菜を食べやすい大きさに切ります。",
+      "鍋に水とコンソメを入れて沸かします。",
+      "鶏肉と野菜を加え、鶏肉に十分火が通るまで煮ます。",
+      "味を確認して器に盛ります。"
+    ],
+    "reason": "肌寒い日にも食べやすい温かいスープです。"
+  }
+]

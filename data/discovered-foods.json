@@ -1,0 +1,5196 @@
+[
+  {
+    "id": "discovered-20261216-e38197e38289",
+    "name": "しらすとネギの出し巻き卵定食",
+    "nameJa": "しらすとネギの出し巻き卵定食",
+    "description": "ふんわりと焼き上げたしらすとネギ入りの出し巻き卵に、ご飯と温かいお味噌汁を合わせた、日本の朝の定番でありながらちょっと贅沢な定食です。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": 450,
+    "budget": 450,
+    "difficulty": "簡単",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "卵",
+        "amount": "3個"
+      },
+      {
+        "name": "釜揚げしらす",
+        "amount": "30g"
+      },
+      {
+        "name": "万能ネギ",
+        "amount": "2本"
+      },
+      {
+        "name": "白だし",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "水",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "適量"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1膳"
+      },
+      {
+        "name": "インスタント味噌汁",
+        "amount": "1食分"
+      }
+    ],
+    "steps": [
+      "万能ネギを小口切りにします。",
+      "ボウルに卵を割り入れ、白だしと水を加えてよく混ぜ合わせます。",
+      "混ぜた卵液に、釜揚げしらすと刻んだ万能ネギを加えます。",
+      "卵焼き器にサラダ油を薄く引き、中火で温めます。",
+      "卵液の3分の1を流し込み、表面が少し固まってきたら奥から手前に向けて巻き上げます。",
+      "残りの卵液を2回に分けて同様に流し込み、きれいに巻き上げます。",
+      "焼き上がった出し巻き卵を食べやすい大きさに切り、お茶わんに入れたご飯とお湯を注いだお味噌汁と一緒に器ルに盛り付けます。"
+    ],
+    "reason": "12℃の肌寒い曇りの朝には、だしの香る温かい出し巻き卵と味噌汁が体を芯から温めてくれます。スーパーで手に入りやすい手頃な食材で簡単に作れるため、留学生の朝食にもぴったりです。",
+    "recommendationReason": "12℃の肌寒い曇りの朝には、だしの香る温かい出し巻き卵と味噌汁が体を芯から温めてくれます。スーパーで手に入りやすい手頃な食材で簡単に作れるため、留学生の朝食にもぴったりです。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T08:40:07.034Z"
+  },
+  {
+    "id": "discovered-20261216-e9af96e381ae",
+    "name": "鯖の塩焼き",
+    "nameJa": "鯖の塩焼き",
+    "description": "シンプルな塩味で鯖を焼くだけの、素材の旨味を引き立てる定番の一品です。手軽に作れて、寒い冬の夕食にぴったりです。",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": null,
+    "budget": null,
+    "difficulty": "簡単",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%E9%AF%96%E3%81%AE%E5%A1%A9%E7%84%BC%E3%81%8D.jpg/1280px-%E9%AF%96%E3%81%AE%E5%A1%A9%E7%84%BC%E3%81%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageMetadata": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%E9%AF%96%E3%81%AE%E5%A1%A9%E7%84%BC%E3%81%8D.jpg/1280px-%E9%AF%96%E3%81%AE%E5%A1%A9%E7%84%BC%E3%81%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E9%AF%96%E3%81%AE%E5%A1%A9%E7%84%BC%E3%81%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:鯖の塩焼き.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%AF%96%E3%81%AE%E5%A1%A9%E7%84%BC%E3%81%8D.jpg",
+      "author": "Kyu3",
+      "license": "CC BY-SA 4.0",
+      "attribution": "true",
+      "source": "Wikimedia Commons"
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "鯖",
+        "amount": "200g"
+      },
+      {
+        "name": "塩",
+        "amount": "ひとつまみ"
+      },
+      {
+        "name": "胡椒",
+        "amount": "ひとつまみ"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "ねぎ",
+        "amount": "1本（小口切り）"
+      },
+      {
+        "name": "油",
+        "amount": "小さじ1"
+      }
+    ],
+    "steps": [
+      "鯖の両面に塩と胡椒を振り、軽く押し付ける。",
+      "フライパンに油を熱し、鯖を皮目から焼く。焼き色がついたら裏返す。",
+      "フライパンにみりん、醤油、砂糖を混ぜたタレを加え、鯖に絡めながら数分焼く。",
+      "皿に盛り付け、刻んだねぎを散らして完成。"
+    ],
+    "reason": "素材の味を活かしたシンプルさと、手軽に作れる点が魅力。冷え込む12℃の天候でも温かく、満足感のある一皿です。",
+    "recommendationReason": "素材の味を活かしたシンプルさと、手軽に作れる点が魅力。冷え込む12℃の天候でも温かく、満足感のある一皿です。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T08:39:53.277Z"
+  },
+  {
+    "id": "discovered-20261216-e3818ae5a5bd",
+    "name": "お好み焼き",
+    "nameJa": "お好み焼き",
+    "description": "ふわふわのキャベツと豚肉を混ぜた、ボリューム満点の鉄板焼きです。具材がたっぷり入るので、体が温まり、栄養もバランス良く摂れます。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": null,
+    "difficulty": "中級",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Okonomiyaki_-a_Japanese_savory_pancake_in_Osaka%2C_Japan.jpg/1280px-Okonomiyaki_-a_Japanese_savory_pancake_in_Osaka%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageMetadata": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Okonomiyaki_-a_Japanese_savory_pancake_in_Osaka%2C_Japan.jpg/1280px-Okonomiyaki_-a_Japanese_savory_pancake_in_Osaka%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Okonomiyaki_-a_Japanese_savory_pancake_in_Osaka%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Okonomiyaki -a Japanese savory pancake in Osaka, Japan.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_-a_Japanese_savory_pancake_in_Osaka,_Japan.jpg",
+      "author": "Joli Rumi",
+      "license": "CC BY-SA 4.0",
+      "attribution": "true",
+      "source": "Wikimedia Commons"
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "キャベツ",
+        "amount": "200g"
+      },
+      {
+        "name": "もやし",
+        "amount": "100g"
+      },
+      {
+        "name": "豚バラ薄切り",
+        "amount": "100g"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      },
+      {
+        "name": "片栗粉",
+        "amount": "30g"
+      },
+      {
+        "name": "小麦粉",
+        "amount": "30g"
+      },
+      {
+        "name": "水",
+        "amount": "50ml"
+      },
+      {
+        "name": "ねぎ（小口切り）",
+        "amount": "1本"
+      },
+      {
+        "name": "天かす",
+        "amount": "20g"
+      },
+      {
+        "name": "紅しょうが",
+        "amount": "10g"
+      },
+      {
+        "name": "お好み焼きソース",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "青のり",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "かつお節",
+        "amount": "小さじ1"
+      }
+    ],
+    "steps": [
+      "1. キャベツを細かく千切りにし、もやしは洗って水気を切る。",
+      "2. ボウルにキャベツ、もやし、天かす、紅しょうが、ねぎを入れ、片栗粉、小麦粉、水を加えてよく混ぜる。",
+      "3. 1の混合物に卵を割り入れ、さらに混ぜる。",
+      "4. フライパンに油を熱し、豚バラ薄切りを炒める。豚肉がほぼ焼けたら、3の生地を流し入れ、平らに広げる。",
+      "5. 中火で約5分焼き、裏返してさらに5分焼く。",
+      "6. 皿に盛り、好みでお好み焼きソースとマヨネーズをかけ、青のりとかつお節を振りかける。"
+    ],
+    "reason": "寒い季節にぴったりで、具だくさんで栄養満点。手軽に作れるので忙しい学生にもおすすめです。",
+    "recommendationReason": "寒い季節にぴったりで、具だくさんで栄養満点。手軽に作れるので忙しい学生にもおすすめです。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T08:39:52.453Z"
+  },
+  {
+    "id": "discovered-20261216-e8b186e88590",
+    "name": "豆腐とワカメの味噌汁とハムエッグの朝食",
+    "nameJa": "豆腐とワカメの味噌汁とハムエッグの朝食",
+    "description": "日本の朝食の定番である、あつあつの味噌汁と香ばしいハムエッグのセットです。手に入りやすい食材で簡単に作ることができます。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 15,
+    "calories": 350,
+    "budget": 300,
+    "difficulty": "簡単",
+    "image": "https://api.openverse.org/v1/images/71762b87-4ed5-4f5c-834b-16b8f0b96bf1/thumb/",
+    "imageMetadata": {
+      "url": "https://api.openverse.org/v1/images/71762b87-4ed5-4f5c-834b-16b8f0b96bf1/thumb/",
+      "originalUrl": "https://live.staticflickr.com/2243/1718230657_b8c64110c0_b.jpg",
+      "title": "japanese miso soup",
+      "sourceUrl": "https://www.flickr.com/photos/7466314@N05/1718230657",
+      "author": "iandeth",
+      "license": "by",
+      "attribution": "\"japanese miso soup\" by iandeth is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "source": "Openverse"
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "ロースハム",
+        "amount": "4枚"
+      },
+      {
+        "name": "絹ごし豆腐",
+        "amount": "1/2丁"
+      },
+      {
+        "name": "乾燥ワカメ",
+        "amount": "3g"
+      },
+      {
+        "name": "白米（ご飯）",
+        "amount": "お茶碗2杯分"
+      },
+      {
+        "name": "だし汁",
+        "amount": "400ml"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "小さじ1"
+      }
+    ],
+    "steps": [
+      "乾燥ワカメを水で戻し、水気を絞ります。豆腐は食べやすい大きさにサイコロ状に切ります。",
+      "鍋にだし汁を入れて火にかけ、沸騰したら豆腐とワカメを入れます。",
+      "一度火を止めて味噌を溶かし入れ、再び弱火で温めます（沸騰させないように注意します）。",
+      "フライパンにサラダ油を熱し、ロースハムと卵を割り入れて目玉焼きを作ります。",
+      "お椀にご飯と味噌汁をよそい、ハムエッグを皿に盛り付けて完成です。"
+    ],
+    "reason": "曇りで少し肌寒い11.6度の朝に、温かい味噌汁が体を芯から温めてくれます。調理も簡単で朝の忙しい時間におすすめです。",
+    "recommendationReason": "曇りで少し肌寒い11.6度の朝に、温かい味噌汁が体を芯から温めてくれます。調理も簡単で朝の忙しい時間におすすめです。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:50:47.628Z"
+  },
+  {
+    "id": "discovered-20261216-e382ade383a3",
+    "name": "キャベツと豚肉の味噌炒め定食",
+    "nameJa": "キャベツと豚肉の味噌炒め定食",
+    "description": "シャキシャキのキャベツと豚肉をコクのある味噌ダレで炒めた、ご飯がすすむボリューム満点の朝食定食です。温かいご飯とお味噌汁を添えてどうぞ。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": 550,
+    "budget": 600,
+    "difficulty": "簡単",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "豚こま切れ肉",
+        "amount": "100g"
+      },
+      {
+        "name": "キャベツ",
+        "amount": "2枚"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/4個"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "小さじ1/2"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1杯"
+      },
+      {
+        "name": "インスタント味噌汁",
+        "amount": "1食分"
+      }
+    ],
+    "steps": [
+      "キャベツは一口大にちぎり、玉ねぎは薄切りにします。",
+      "小さめのボウルに味噌、醤油、みりん、砂糖を混ぜ合わせて合わせ調味料を作ります。",
+      "フライパンにサラダ油を熱し、豚こま切れ肉の色が変わるまで中火で炒めます。",
+      "玉ねぎとキャベツを加え、野菜がしんなりするまで炒め合わせます。",
+      "合わせ調味料を回し入れ、全体に味が絡むように手早く炒めます。",
+      "お皿に盛り付け、ご飯とお湯を注いだお味噌汁と一緒に定食スタイルでいただきます。"
+    ],
+    "reason": "曇りで少し肌寒い朝に、しっかり体を温めてエネルギーチャージできる温かいおかずです。スーパーで手に入りやすい食材で手軽に作れます。",
+    "recommendationReason": "曇りで少し肌寒い朝に、しっかり体を温めてエネルギーチャージできる温かいおかずです。スーパーで手に入りやすい食材で手軽に作れます。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:50:34.245Z"
+  },
+  {
+    "id": "discovered-20261216-e8b19ae382ad",
+    "name": "豚キムチ炒め",
+    "nameJa": "豚キムチ炒め",
+    "description": "豚肉と白菜キムチを強火で一気に炒め合わせた、ご飯が進むスタミナおかずです。調味料も少なく、フライパンひとつで簡単に作れます。",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 15,
+    "calories": 450,
+    "budget": 600,
+    "difficulty": "簡単",
+    "image": "https://api.openverse.org/v1/images/1eb59afb-514d-4ce7-b6aa-cc9f7e5008d3/thumb/",
+    "imageMetadata": {
+      "url": "https://api.openverse.org/v1/images/1eb59afb-514d-4ce7-b6aa-cc9f7e5008d3/thumb/",
+      "originalUrl": "https://live.staticflickr.com/8661/15970581002_f7e074c8f8_b.jpg",
+      "title": "2014.11.10",
+      "sourceUrl": "https://www.flickr.com/photos/15782973@N00/15970581002",
+      "author": "Kumiko Awa",
+      "license": "by-nc",
+      "attribution": "\"2014.11.10\" by Kumiko Awa is licensed under CC BY-NC 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc/2.0/.",
+      "source": "Openverse"
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "豚バラ肉（薄切り）",
+        "amount": "200g"
+      },
+      {
+        "name": "白菜キムチ",
+        "amount": "150g"
+      },
+      {
+        "name": "ニラ",
+        "amount": "1束"
+      },
+      {
+        "name": "ごま油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "酒",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "鶏ガラスープの素",
+        "amount": "小さじ半"
+      }
+    ],
+    "steps": [
+      "豚バラ肉は食べやすいように一口大（約5cm幅）に切る。",
+      "ニラは根元を少し切り落とし、4cm幅のざく切りにする。",
+      "フライパンにごま油を引いて中火で熱し、豚バラ肉の色が変わるまで炒める。",
+      "豚肉に火が通ったら、白菜キムチを加えて全体をよく混ぜながら2分ほど炒める。",
+      "酒、醤油、鶏ガラスープの素を加え、さらに炒め合わせる。",
+      "最後にニラを加え、しんなりするまでサッと炒め合わせたら皿に盛り付ける。"
+    ],
+    "reason": "気温が11.6度と肌寒い曇りの日に、ピリ辛のキムチ炒めを食べて体の中から温まりましょう。日本のスーパーで手に入りやすい食材だけで作れて、調理時間も短いため、忙しい留学生にもぴったりです。",
+    "recommendationReason": "気温が11.6度と肌寒い曇りの日に、ピリ辛のキムチ炒めを食べて体の中から温まりましょう。日本のスーパーで手に入りやすい食材だけで作れて、調理時間も短いため、忙しい留学生にもぴったりです。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:50:28.397Z"
+  },
+  {
+    "id": "discovered-20261216-e381bbe38186",
+    "name": "ほうれん草と豚肉の卵とじ丼",
+    "nameJa": "ほうれん草と豚肉の卵とじ丼",
+    "description": "寒い朝にぴったりの、温かくて栄養バランス抜群の卵とじ丼です。甘辛い出汁が豚肉とほうれん草にしっかり染み込み、ご飯が進む一品です。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 15,
+    "calories": 450,
+    "budget": 400,
+    "difficulty": "簡単",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "ご飯",
+        "amount": "1膳"
+      },
+      {
+        "name": "豚薄切り肉",
+        "amount": "80g"
+      },
+      {
+        "name": "ほうれん草",
+        "amount": "1株"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/4個"
+      },
+      {
+        "name": "水",
+        "amount": "150ml"
+      },
+      {
+        "name": "めんつゆ（3倍濃縮）",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "砂糖",
+        "amount": "小さじ1"
+      }
+    ],
+    "steps": [
+      "ほうれん草は水洗いして長さ4cmに切り、玉ねぎは薄切りにします。豚肉も食べやすい大きさに切ります。",
+      "小さめのフライパンか鍋に水、めんつゆ、砂糖を入れて火をつけ、沸騰したら玉ねぎと豚肉を加えます。",
+      "肉の色が変わったらほうれん草を加え、しんなりするまで1〜2分煮ます。",
+      "溶き卵の2/3量を回し入れ、蓋をして弱火で1分ほど加熱します。",
+      "残りの卵を加え、お好みの半熟加減になったら火を止めます。",
+      "温かいご飯をどんぶりに盛って、上から具材を汁ごとふんわりとかけます。"
+    ],
+    "reason": "気温が2度と冷え込む朝に、体を芯から温めてくれる温かい丼ぶりです。日本のスーパーで手に入りやすい手頃な食材だけで作れて、調理も簡単なので留学生の方にもおすすめです。",
+    "recommendationReason": "気温が2度と冷え込む朝に、体を芯から温めてくれる温かい丼ぶりです。日本のスーパーで手に入りやすい手頃な食材だけで作れて、調理も簡単なので留学生の方にもおすすめです。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:28:31.837Z"
+  },
+  {
+    "id": "discovered-20261216-e382b5e38390",
+    "name": "サバの味噌焼き",
+    "nameJa": "サバの味噌焼き",
+    "description": "シンプルでヘルシーな焼き魚料理。サバに味噌と甘辛いタレを絡めて焼くだけで、香ばしくて食欲をそそる一品です。",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": null,
+    "difficulty": "簡単",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "サバ（1尾）",
+        "amount": "1尾"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "酒",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1/2"
+      },
+      {
+        "name": "ネギ（小口切り）",
+        "amount": "1本"
+      }
+    ],
+    "steps": [
+      "サバの内臓と頭を取り除き、鱗を取り除く。軽く塩を振り、5分ほど置いておく。",
+      "ボウルに味噌、酒、みりん、砂糖、塩を入れ、よく混ぜてタレを作る。",
+      "フライパンまたはグリルで中火でサバを両面焼く。最初に皮面を焼き、焼き色が付いたら裏返す。",
+      "焼き上がったら、作ったタレをかけてさらに1〜2分焼き、タレがとろりと絡まるまで焼く。",
+      "皿に盛り、ネギを散らして完成。"
+    ],
+    "reason": "手軽に作れて、魚の旨味と味噌のコクが絶妙にマッチ。寒い冬の夜に体も心も温まります。",
+    "recommendationReason": "手軽に作れて、魚の旨味と味噌のコクが絶妙にマッチ。寒い冬の夜に体も心も温まります。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:28:21.169Z"
+  },
+  {
+    "id": "discovered-20261216-e7899be38199",
+    "name": "牛すき焼き風うどん",
+    "nameJa": "牛すき焼き風うどん",
+    "description": "寒い日にぴったりの、甘辛いすき焼きの味を手軽なうどんで再現しました。牛肉の旨味が染み込んだうどんと野菜が絶品です。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 20,
+    "calories": 650,
+    "budget": 650,
+    "difficulty": "簡単",
+    "image": "https://api.openverse.org/v1/images/bc109fdd-6bce-4c31-a138-49a61cd73205/thumb/",
+    "imageMetadata": {
+      "url": "https://api.openverse.org/v1/images/bc109fdd-6bce-4c31-a138-49a61cd73205/thumb/",
+      "originalUrl": "https://live.staticflickr.com/2846/33655826585_fb21c5b8e0_b.jpg",
+      "title": "Japanese set meal",
+      "sourceUrl": "https://www.flickr.com/photos/97403714@N02/33655826585",
+      "author": "Victor Wong (sfe-co2)",
+      "license": "by-nc-sa",
+      "attribution": "\"Japanese set meal\" by Victor Wong (sfe-co2) is licensed under CC BY-NC-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/2.0/.",
+      "source": "Openverse"
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "冷凍うどん",
+        "amount": "1玉"
+      },
+      {
+        "name": "牛切り落とし肉",
+        "amount": "120g"
+      },
+      {
+        "name": "長ネギ",
+        "amount": "1/2本"
+      },
+      {
+        "name": "白菜",
+        "amount": "2枚"
+      },
+      {
+        "name": "椎茸",
+        "amount": "1個"
+      },
+      {
+        "name": "木綿豆腐",
+        "amount": "1/4丁"
+      },
+      {
+        "name": "水",
+        "amount": "200ml"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      }
+    ],
+    "steps": [
+      "長ネギは斜め切りにし、白菜は食べやすい大きさのざく切りにします。椎茸は軸を落として薄切りにし、木綿豆腐は4等分に切ります。",
+      "小さめの鍋またはフライパンに、水、醤油、みりん、砂糖を入れて中火にかけ、煮立たせます。",
+      "煮立った汁に長ネギ、白菜、椎茸、木綿豆腐を入れて、野菜が少し柔らかくなるまで2分ほど煮ます。",
+      "牛肉を加えてアクを取りながら、肉の色が変わるまでさらに煮ます。",
+      "冷凍うどんを凍ったまま鍋に入れ、蓋をして中火で約3分、うどんがほぐれるまで煮込みます。",
+      "器に盛り付け、お好みで生卵を絡めながらお召し上がりください。"
+    ],
+    "reason": "気温が2度と冷え込む日に、体を芯から温めてくれる熱々のすき焼き風うどんを選びました。日本のスーパーで手に入りやすい手頃な食材だけで作れるため、留学生の方にもおすすめです。",
+    "recommendationReason": "気温が2度と冷え込む日に、体を芯から温めてくれる熱々のすき焼き風うどんを選びました。日本のスーパーで手に入りやすい手頃な食材だけで作れるため、留学生の方にもおすすめです。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:28:17.994Z"
+  },
+  {
+    "id": "discovered-20261216-e7899be4b8bc",
+    "name": "牛丼",
+    "nameJa": "牛丼",
+    "description": "ひき肉と玉ねぎを甘辛いタレで煮込み、熱々のご飯にのせる、定番の日本の定食。手軽に作れて、寒い日に温まる一品です。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": null,
+    "difficulty": "簡単",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_food_Gyudon_%E7%89%9B%E8%82%89%E4%B8%BC_beef_toppings_and_rice_bowl_June_2026_N13P_01.jpg/1280px-JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_food_Gyudon_%E7%89%9B%E8%82%89%E4%B8%BC_beef_toppings_and_rice_bowl_June_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageMetadata": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_food_Gyudon_%E7%89%9B%E8%82%89%E4%B8%BC_beef_toppings_and_rice_bowl_June_2026_N13P_01.jpg/1280px-JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_food_Gyudon_%E7%89%9B%E8%82%89%E4%B8%BC_beef_toppings_and_rice_bowl_June_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_food_Gyudon_%E7%89%9B%E8%82%89%E4%B8%BC_beef_toppings_and_rice_bowl_June_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:JP 日本 Japan 京都 Kyoto 四條 Shijo side Sukiya Restaurant food Gyudon 牛肉丼 beef toppings and rice bowl June 2026 N13P 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_food_Gyudon_%E7%89%9B%E8%82%89%E4%B8%BC_beef_toppings_and_rice_bowl_June_2026_N13P_01.jpg",
+      "author": "TKdows 2026",
+      "license": "CC0",
+      "attribution": "false",
+      "source": "Wikimedia Commons"
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "牛ひき肉",
+        "amount": "200g"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1個（薄切り）"
+      },
+      {
+        "name": "しょうゆ",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "だし汁",
+        "amount": "200ml"
+      },
+      {
+        "name": "ごま油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "ねぎ（小口切り）",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "フライパンにごま油を熱し、牛ひき肉を入れて炒める。",
+      "肉の色が変わったら玉ねぎを加えて炒める。",
+      "玉ねぎがしんなりしたら、しょうゆ・みりん・砂糖・だし汁を加えて混ぜる。",
+      "中火で5〜7分ほど煮込み、タレが少しとろみを帯びたら火を止める。",
+      "温かいご飯の上にタレと肉を盛り付け、お好みで刻みねぎを散らす。"
+    ],
+    "reason": "冬の寒い日に温かいご飯と甘辛い味が体を温め、忙しい昼食にぴったりです。材料もスーパーで手に入るので、手軽に作れます。",
+    "recommendationReason": "冬の寒い日に温かいご飯と甘辛い味が体を温め、忙しい昼食にぴったりです。材料もスーパーで手に入るので、手軽に作れます。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:27:58.666Z"
+  },
+  {
+    "id": "discovered-20261216-e8b19ae381ae",
+    "name": "豚の生姜焼き定食",
+    "nameJa": "豚の生姜焼き定食",
+    "description": "日本の定食屋の定番である豚の生姜焼きです。甘辛いタレと生姜の香りが食欲をそそり、ご飯がよく進む一品です。キャベツの千切りと味噌汁を添えてバランスよく仕上げます。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": 650,
+    "budget": 650,
+    "difficulty": "簡単",
+    "image": "https://api.openverse.org/v1/images/c6602124-4abb-4c0b-b518-54bcaa0e860e/thumb/",
+    "imageMetadata": {
+      "url": "https://api.openverse.org/v1/images/c6602124-4abb-4c0b-b518-54bcaa0e860e/thumb/",
+      "originalUrl": "https://live.staticflickr.com/3677/10373815236_8dba3c171c_b.jpg",
+      "title": "かんだ食堂 - 豚の生姜焼き定食",
+      "sourceUrl": "https://www.flickr.com/photos/66035780@N00/10373815236",
+      "author": "Yohei Yamashita",
+      "license": "by-nc",
+      "attribution": "\"かんだ食堂 - 豚の生姜焼き定食\" by Yohei Yamashita is licensed under CC BY-NC 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc/2.0/.",
+      "source": "Openverse"
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "豚肉薄切り",
+        "amount": "200g"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/2個"
+      },
+      {
+        "name": "キャベツ",
+        "amount": "2枚"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "酒",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "生姜チューブ",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1膳"
+      },
+      {
+        "name": "味噌汁",
+        "amount": "1杯"
+      }
+    ],
+    "steps": [
+      "キャベツを細い千切りにして水にさらしたあと、水気を切っておきます。",
+      "玉ねぎを薄切りにします。",
+      "小さなボウルに醤油、みりん、酒、生姜チューブを混ぜ合わせてタレを作ります。",
+      "フライパンにサラダ油を熱し、玉ねぎをしんなりするまで炒めます。",
+      "豚肉を加えて色が変わるまで中火で炒めます。",
+      "合わせたタレを回し入れ、全体に絡めながら汁気が少なくなるまで炒め合わせます。",
+      "お皿に千切りキャベツと一緒に生姜焼きを盛り付け、ご飯と味噌汁を添えて完成です。"
+    ],
+    "reason": "12月の少し肌寒い曇りの日に、生姜の温かい香りとしっかりとした味付けで体が温まるランチにぴったりです。日本のスーパーで手頃な価格の材料ですぐに作ることができます。",
+    "recommendationReason": "12月の少し肌寒い曇りの日に、生姜の温かい香りとしっかりとした味付けで体が温まるランチにぴったりです。日本のスーパーで手頃な価格の材料ですぐに作ることができます。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:24:09.252Z"
+  },
+  {
+    "id": "discovered-20261216-e3818ae7b2a5",
+    "name": "お粥",
+    "nameJa": "お粥",
+    "description": "朝の体を温める、柔らかくて消化しやすいご飯の粥。シンプルながら栄養満点で、好きなトッピングでアレンジが可能です。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": 2000,
+    "difficulty": "簡単",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Chinese_rice_congee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageMetadata": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Chinese_rice_congee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Chinese_rice_congee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Chinese rice congee.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_rice_congee.jpg",
+      "author": "Daiju Azuma",
+      "license": "CC BY-SA 2.5",
+      "attribution": "true",
+      "source": "Wikimedia Commons"
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "米",
+        "amount": "150g"
+      },
+      {
+        "name": "水",
+        "amount": "800ml"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1/2"
+      },
+      {
+        "name": "鯖の塩焼き",
+        "amount": "1枚（約80g）"
+      },
+      {
+        "name": "梅干し",
+        "amount": "1個"
+      },
+      {
+        "name": "ねぎ",
+        "amount": "1本（みじん切り）"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ1（オプション）"
+      }
+    ],
+    "steps": [
+      "米を洗い、30分ほど水に浸す。",
+      "鍋に米と水を入れ、強火で沸騰させる。",
+      "沸騰したら火を弱め、蓋をして約20分煮る。時々かき混ぜて焦げ付かないようにする。",
+      "20分後、火を止めて10分蒸らす。",
+      "皿にお粥を盛り、鯖の塩焼きをほぐして乗せる。",
+      "梅干しを小さく切り、ねぎとともに散らす。",
+      "味噌を溶かし入れる場合は、別の小さなボウルで味噌を水で溶き、最後に加える。"
+    ],
+    "reason": "寒い季節にぴったりの温かい一品。ご飯の余り物を活用でき、手軽に作れるので忙しい朝でも安心です。",
+    "recommendationReason": "寒い季節にぴったりの温かい一品。ご飯の余り物を活用でき、手軽に作れるので忙しい朝でも安心です。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:24:06.834Z"
+  },
+  {
+    "id": "discovered-20261216-e8a6aae5ad90",
+    "name": "親子丼",
+    "nameJa": "親子丼",
+    "description": "鶏肉と卵を甘辛い出汁で煮込んでご飯にかけた、日本の定番で大人気の丼料理です。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": 650,
+    "budget": 450,
+    "difficulty": "簡単",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Rice_bowl_topped_with_egg_and_chicken_%28Oyako-Donburi%29_%287152668019%29.jpg/1280px-Rice_bowl_topped_with_egg_and_chicken_%28Oyako-Donburi%29_%287152668019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageMetadata": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Rice_bowl_topped_with_egg_and_chicken_%28Oyako-Donburi%29_%287152668019%29.jpg/1280px-Rice_bowl_topped_with_egg_and_chicken_%28Oyako-Donburi%29_%287152668019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Rice_bowl_topped_with_egg_and_chicken_%28Oyako-Donburi%29_%287152668019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Rice bowl topped with egg and chicken (Oyako-Donburi) (7152668019).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rice_bowl_topped_with_egg_and_chicken_(Oyako-Donburi)_(7152668019).jpg",
+      "author": "pelican from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "attribution": "true",
+      "source": "Wikimedia Commons"
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "鶏もも肉",
+        "amount": "150g"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/2個"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1膳分"
+      },
+      {
+        "name": "めんつゆ（3倍濃縮）",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "水",
+        "amount": "100ml"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "鶏もも肉は一口大に切り、玉ねぎは薄切りにします。",
+      "小さめのフライパンに水、めんつゆ、みりんを入れて中火にかけて沸騰させます。",
+      "切った玉ねぎと鶏肉を加え、火が通るまで3〜4分ほど煮ます。",
+      "卵をボウルに軽く溶きほぐし、そのうちの2/3をフライパン回し入れて蓋をし、30秒ほど煮ます。",
+      "残りの卵を回し入れて好みの固さになるまで加熱し、火を止めます。",
+      "どんぶりに温かいご飯を盛って、その上にフライパンの中身を滑らせるようにのせます。"
+    ],
+    "reason": "曇りで少し肌寒い11.6度の気温に、温かくて出汁の効いた親子丼は体が温まります。日本のスーパーで手に入りやすい鶏もも肉と卵だけで作れ、予算も安く抑えられるため留学生にもおすすめです。",
+    "recommendationReason": "曇りで少し肌寒い11.6度の気温に、温かくて出汁の効いた親子丼は体が温まります。日本のスーパーで手に入りやすい鶏もも肉と卵だけで作れ、予算も安く抑えられるため留学生にもおすすめです。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:50:27.605Z"
+  },
+  {
+    "id": "discovered-20261216-e9aeade3818a",
+    "name": "鮭おにぎり",
+    "nameJa": "鮭おにぎり",
+    "description": "焼いた鮭とご飯を混ぜ、手軽に作れる朝食の定番おにぎり。シンプルな味わいで、冷えた朝にもぴったりです。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": null,
+    "difficulty": "簡単",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "ご飯",
+        "amount": "200g"
+      },
+      {
+        "name": "鮭",
+        "amount": "100g"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "海苔",
+        "amount": "1枚"
+      },
+      {
+        "name": "ごま",
+        "amount": "小さじ1"
+      }
+    ],
+    "steps": [
+      "ご飯を炊き、温かいうちに塩を少々振って混ぜる。",
+      "鮭をフライパンで両面を焼き、表面に軽く焦げ目がつくまで調理する。",
+      "焼きあがった鮭をほぐし、炊いたご飯に加えて混ぜ合わせる。",
+      "手に水をつけて、適量のご飯を手に取り、軽く握って形を整える。",
+      "海苔を半分に切り、形を整えたおにぎりを包む。",
+      "ごまを振り、皿に盛りつけて完成。"
+    ],
+    "reason": "鮭の旨味とご飯の甘みが絶妙にマッチし、手軽に作れるので忙しい朝におすすめです。海苔で包むと食感も楽しめます。",
+    "recommendationReason": "鮭の旨味とご飯の甘みが絶妙にマッチし、手軽に作れるので忙しい朝におすすめです。海苔で包むと食感も楽しめます。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T00:24:42.257Z"
+  },
+  {
+    "id": "discovered-20261216-e3819fe381be",
+    "name": "たまごかけご飯",
+    "nameJa": "たまごかけご飯",
+    "description": "シンプルで栄養満点の朝食。温かいご飯に生卵と醤油をかけ、ねぎや海苔で彩りを添えるだけで、手軽にエネルギー補給ができます。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 10,
+    "calories": null,
+    "budget": 400,
+    "difficulty": "簡単",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "ご飯",
+        "amount": "200g"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "ねぎ",
+        "amount": "小口切り1/2本"
+      },
+      {
+        "name": "海苔（お好みで）",
+        "amount": "1枚"
+      }
+    ],
+    "steps": [
+      "1. ご飯を温める。電子レンジで約1分、または鍋で温めます。",
+      "2. 卵を割り、ボウルに入れて軽く溶きほぐす。",
+      "3. 温めたご飯の上に溶き卵をかける。",
+      "4. 醤油を全体に回しかける。",
+      "5. ねぎを散らし、海苔を添えて完成。"
+    ],
+    "reason": "温かいご飯と生卵の組み合わせは、朝から体を温め、エネルギーを素早く補給するのに最適です。調理時間が短く、手軽に作れるので忙しい朝にぴったりです。",
+    "recommendationReason": "温かいご飯と生卵の組み合わせは、朝から体を温め、エネルギーを素早く補給するのに最適です。調理時間が短く、手軽に作れるので忙しい朝にぴったりです。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T00:24:01.102Z"
+  },
+  {
+    "id": "discovered-20261216-e88289e38198",
+    "name": "肉じゃが",
+    "nameJa": "肉じゃが",
+    "description": "日本の家庭料理の定番である肉じゃがは、薄切り肉とじゃがいも、玉ねぎ、にんじんを甘辛い醤油味で煮込んだ、心も体も温まる優しい味わいの煮物です。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 30,
+    "calories": 450,
+    "budget": 600,
+    "difficulty": "簡単",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "じゃがいも",
+        "amount": "3個"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1個"
+      },
+      {
+        "name": "にんじん",
+        "amount": "1/2本"
+      },
+      {
+        "name": "豚肉薄切り",
+        "amount": "200g"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "水",
+        "amount": "300ml"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1.5"
+      },
+      {
+        "name": "和風だしの素",
+        "amount": "小さじ1"
+      }
+    ],
+    "steps": [
+      "じゃがいもは皮をむき、一口大の大きさに切って水に5分ほどさらします。玉ねぎはくし形に切り、にんじんはお手頃な乱切りにします。",
+      "豚肉は食べやすい長さに切ります。",
+      "鍋にサラダ油を熱し、中火で豚肉の色が変わるまで炒めます。",
+      "鍋に水気を切ったじゃがいも、玉ねぎ、にんじんを加えて全体を軽く炒め合わせます。",
+      "水、和風だしの素、砂糖、みりん、醤油を加え、強火にします。煮立ったらアクを取り除きます。",
+      "落とし蓋（またはアルミホイル）をして、弱火から中火で約15〜20分、じゃがいもに竹串がすっと通るまで煮込みます。",
+      "蓋を外し、強火で少し煮汁を飛ばしながら全体を優しく混ぜ合わせ、味を馴染ませたら器に盛り付けます。"
+    ],
+    "reason": "12月の肌寒い晴れの日には、ほくほくのじゃがいもと温かい煮汁が染みた肉じゃががぴったりです。日本のスーパーで手に入りやすい手頃な食材だけで作ることができ、日本の家庭の味をしっかり楽しめます。",
+    "recommendationReason": "12月の肌寒い晴れの日には、ほくほくのじゃがいもと温かい煮汁が染みた肉じゃががぴったりです。日本のスーパーで手に入りやすい手頃な食材だけで作ることができ、日本の家庭の味をしっかり楽しめます。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T00:22:18.508Z"
+  },
+  {
+    "id": "discovered-20261216-e9b68fe88289",
+    "name": "鶏肉と野菜の照り焼き丼",
+    "nameJa": "鶏肉と野菜の照り焼き丼",
+    "description": "鶏肉と季節の野菜を甘辛い照り焼きソースで炒め、ご飯にのせたシンプルでボリューム満点の昼食。手軽に作れて、寒い日にぴったりの温かい一皿です。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": null,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/gb7d05a336518d14feb8dd25d8b334fab9aadd76821adc44191d20e50a3fbb608eb18f24cd1c385d6d9e4a8812edb483cfff6c40698437329b69f7f7a1f916fec_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/gb7d05a336518d14feb8dd25d8b334fab9aadd76821adc44191d20e50a3fbb608eb18f24cd1c385d6d9e4a8812edb483cfff6c40698437329b69f7f7a1f916fec_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/chicken-teriyaki-sauce-8091825/",
+      "author": "GastroFotos",
+      "tags": "chicken, teriyaki sauce, chicken breast, rice, asian, food, meal, cuisine",
+      "imageId": 8091825,
+      "searchKeyword": "Japanese teriyaki chicken rice bowl food",
+      "matchedTags": [
+        "teriyaki",
+        "chicken",
+        "rice"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "鶏もも肉",
+        "amount": "200g"
+      },
+      {
+        "name": "にんじん",
+        "amount": "1/2本"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/2個"
+      },
+      {
+        "name": "ブロッコリー",
+        "amount": "1/2株"
+      },
+      {
+        "name": "ごま油",
+        "amount": "1小さじ"
+      },
+      {
+        "name": "醤油",
+        "amount": "3大さじ"
+      },
+      {
+        "name": "みりん",
+        "amount": "2大さじ"
+      },
+      {
+        "name": "酒",
+        "amount": "2大さじ"
+      },
+      {
+        "name": "砂糖",
+        "amount": "1大さじ"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1合"
+      },
+      {
+        "name": "青ねぎ",
+        "amount": "1/2束"
+      },
+      {
+        "name": "ごま",
+        "amount": "1大さじ"
+      }
+    ],
+    "steps": [
+      "1. 1合の米を洗い、炊飯器で炊く。",
+      "2. 鶏もも肉を一口大に切り、塩胡椒で下味をつける。",
+      "3. フライパンにごま油を熱し、鶏肉を表面がきつね色になるまで焼く。",
+      "4. 余分な油を拭き取り、にんじん、玉ねぎ、ブロッコリーを加えて炒める。",
+      "5. 醤油、みりん、酒、砂糖を混ぜたタレを加え、蓋をして5分ほど煮る。",
+      "6. 皿に炊いたご飯を盛り、照り焼き鶏と野菜をのせる。青ねぎとごまを散らして完成。"
+    ],
+    "reason": "材料が手に入りやすく、調理時間も短く済むので、忙しい昼休みにもぴったり。甘みと旨味のバランスが良く、子どもから大人まで楽しめます。",
+    "recommendationReason": "材料が手に入りやすく、調理時間も短く済むので、忙しい昼休みにもぴったり。甘みと旨味のバランスが良く、子どもから大人まで楽しめます。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T03:27:08.491Z"
+  },
+  {
+    "id": "discovered-20261216-e7b48de8b186",
+    "name": "納豆ごはん",
+    "nameJa": "納豆ごはん",
+    "description": "シンプルで栄養満点の朝食。納豆とご飯を混ぜて、手軽に作れます。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 15,
+    "calories": null,
+    "budget": 500,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g6b4fbb0eb9527dd4765e9076d9a7feb928f1c4c8e3324762ef0af5d5e2f402bc9b8b882be5822f04c154ce55a27f5701763589a26765f4e5feb285f2991b3221_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g6b4fbb0eb9527dd4765e9076d9a7feb928f1c4c8e3324762ef0af5d5e2f402bc9b8b882be5822f04c154ce55a27f5701763589a26765f4e5feb285f2991b3221_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/natto-rice-food-japanese-breakfast-6109813/",
+      "author": "魔理沙のズボラ飯",
+      "tags": "natto, rice, food, japanese breakfast, japanese food, dish, chopsticks, bowl, delicious, natto, natto, natto, natto, natto, japanese breakfast, japanese breakfast",
+      "imageId": 6109813,
+      "searchKeyword": "Japanese natto fermented soybeans rice bowl food",
+      "matchedTags": [
+        "natto",
+        "rice",
+        "bowl"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "炊いたご飯",
+        "amount": "200g"
+      },
+      {
+        "name": "納豆",
+        "amount": "1パック（約50g）"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "ねぎ（みじん切り）",
+        "amount": "1本"
+      },
+      {
+        "name": "からし",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. 炊いたご飯をボウルに入れ、少し温める。",
+      "2. 納豆をパックから取り出し、醤油、みりん、砂糖、塩を加えてよく混ぜる。",
+      "3. 混ぜた納豆をご飯に加えて全体をよく混ぜる。",
+      "4. みじん切りにしたねぎを散らす。",
+      "5. からしを添えて完成。"
+    ],
+    "reason": "忙しい朝でも5分で作れる、たんぱく質と食物繊維が豊富で体に優しい一品です。",
+    "recommendationReason": "忙しい朝でも5分で作れる、たんぱく質と食物繊維が豊富で体に優しい一品です。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-16T00:22:16.512Z"
+  },
+  {
+    "id": "discovered-20261214-e9b0bbe381ae",
+    "name": "鰻の蒲焼き丼",
+    "nameJa": "鰻の蒲焼き丼",
+    "description": "香ばしく焼き上げた鰻を甘辛いタレで味付けし、ご飯の上に乗せた定番の丼料理です。冬の寒い日にぴったりの温かい一皿。",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 45,
+    "calories": null,
+    "budget": 5000,
+    "difficulty": "中級",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "鰻の蒲焼き用フィレ",
+        "amount": "2本（約400g）"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1.5"
+      },
+      {
+        "name": "酒",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1/2"
+      },
+      {
+        "name": "水",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "ご飯",
+        "amount": "2合（約360g）"
+      },
+      {
+        "name": "青ねぎ",
+        "amount": "適量（小口切り）"
+      }
+    ],
+    "steps": [
+      "1. 鰻の蒲焼き用フィレを水で軽く洗い、キッチンペーパーで水気を拭き取ります。",
+      "2. 醤油、みりん、砂糖、酒、塩、水を混ぜてタレを作ります。",
+      "3. フィレにタレを塗り、ラップで包み、冷蔵庫で30分ほど漬け込みます。",
+      "4. フライパンに油を少量熱し、鰻を皮側を下にして焼きます。焼き色がついたら裏返し、再びタレを塗って焼きます。",
+      "5. タレがとろりと絡まるまで焼き、火を止めます。",
+      "6. ご飯を丼に盛り、焼いた鰻を乗せます。",
+      "7. 残ったタレを鰻の上にかけ、青ねぎを散らして完成です。"
+    ],
+    "reason": "鰻の旨味と甘辛いタレが、寒い日に体を温めるとともに、心も満たしてくれる料理です。手軽に作れるので、忙しい夜にもおすすめです。",
+    "recommendationReason": "鰻の旨味と甘辛いタレが、寒い日に体を温めるとともに、心も満たしてくれる料理です。手軽に作れるので、忙しい夜にもおすすめです。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:56:58.651Z"
+  },
+  {
+    "id": "discovered-20261214-e381a1e38289",
+    "name": "ちらし寿司",
+    "nameJa": "ちらし寿司",
+    "description": "ご飯の上に色とりどりの具材を散らした、見た目も楽しい日本の定番ランチです。手軽に作れ、食材を工夫すれば栄養バランスも整います。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": 700,
+    "budget": 2000,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g6a9c5bb19958bc5860d72e590aa3fe597ea390598ec61da624eea3259ac4485e72e099f6052bf69c07a257278c55ed2a068166dff49e65b34dec773db9845d1d_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g6a9c5bb19958bc5860d72e590aa3fe597ea390598ec61da624eea3259ac4485e72e099f6052bf69c07a257278c55ed2a068166dff49e65b34dec773db9845d1d_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/sushi-sushi-rolls-japanese-cuisine-4956246/",
+      "author": "Mayorga-Photo",
+      "tags": "sushi, sushi rolls, japanese cuisine, japanese food, flat lay, sushi, sushi, sushi, sushi, sushi",
+      "imageId": 4956246,
+      "searchKeyword": "Japanese sushi assorted sushi food",
+      "matchedTags": [
+        "sushi"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "寿司飯",
+        "amount": "200g"
+      },
+      {
+        "name": "ツナの刺身",
+        "amount": "50g"
+      },
+      {
+        "name": "サーモンの刺身",
+        "amount": "50g"
+      },
+      {
+        "name": "きゅうり",
+        "amount": "1/4本"
+      },
+      {
+        "name": "海苔",
+        "amount": "1枚"
+      },
+      {
+        "name": "卵焼き",
+        "amount": "1枚"
+      },
+      {
+        "name": "アボカド",
+        "amount": "1/4個"
+      },
+      {
+        "name": "とびこ",
+        "amount": "10g"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "わさび",
+        "amount": "少々"
+      },
+      {
+        "name": "おろし生姜",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. ご飯を炊き、温かいうちに酢、砂糖、塩を混ぜた酢飯に混ぜ合わせる。",
+      "2. 刺身は食べやすい大きさに切り、きゅうりは千切り、アボカドは薄くスライスする。",
+      "3. 皿に酢飯を盛り、中央に海苔を敷く。",
+      "4. 海苔の上に刺身、きゅうり、アボカド、卵焼き、とびこを彩りよく散らす。",
+      "5. 全体に醤油を回し、わさびとおろし生姜を添えて完成。"
+    ],
+    "reason": "シンプルな材料で手軽に作れるので、忙しい昼食にぴったりです。具材を変えるだけで毎回違った味わいが楽しめます。",
+    "recommendationReason": "シンプルな材料で手軽に作れるので、忙しい昼食にぴったりです。具材を変えるだけで毎回違った味わいが楽しめます。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:56:57.999Z"
+  },
+  {
+    "id": "discovered-20261214-e585b7e381a0",
+    "name": "具だくさん豚汁と塩鮭の定食",
+    "nameJa": "具だくさん豚汁と塩鮭の定食",
+    "description": "マイナス10度を下回る厳しい寒さの日にぴったりの、体の中からしっかり温まる日本の定番定食です。根菜たっぷりの豚汁と、香ばしく焼いた塩鮭、白ごはんの組み合わせでホッとする味わいです。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": 650,
+    "budget": 750,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g6ef8685144cdcfedd8cfdd4abe10cf2ddb6c316b60a32d65a99bba22c70de38ade9e0385db85a6700dad06144903aaf5fb87775b01085004c74ee9a893d52bf7_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g6ef8685144cdcfedd8cfdd4abe10cf2ddb6c316b60a32d65a99bba22c70de38ade9e0385db85a6700dad06144903aaf5fb87775b01085004c74ee9a893d52bf7_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/new-years-eve-salmon-fish-seafood-518032/",
+      "author": "cattalin",
+      "tags": "new year's eve, salmon, fish, seafood, veggies, nature, salad, meal, dish, plate, food, cuisine, Tasmania, Strahan, Australia",
+      "imageId": 518032,
+      "searchKeyword": "Japanese grilled salmon food plate",
+      "matchedTags": [
+        "salmon",
+        "plate"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "塩鮭の切り身",
+        "amount": "2切れ"
+      },
+      {
+        "name": "豚バラ肉薄切り",
+        "amount": "100g"
+      },
+      {
+        "name": "大根",
+        "amount": "100g"
+      },
+      {
+        "name": "人参",
+        "amount": "50g"
+      },
+      {
+        "name": "ごぼう",
+        "amount": "50g"
+      },
+      {
+        "name": "里芋",
+        "amount": "2個"
+      },
+      {
+        "name": "長ネギ",
+        "amount": "1/2本"
+      },
+      {
+        "name": "木綿豆腐",
+        "amount": "1/2丁"
+      },
+      {
+        "name": "ごま油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "だし汁",
+        "amount": "600ml"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "白ごはん",
+        "amount": "2膳分"
+      }
+    ],
+    "steps": [
+      "大根と人参はイチョウ切り、ごぼうは薄い斜め切りにして水にさらす。里芋は一口大に切り、長ネギは小口切り、豆腐は一口大に切る。",
+      "鍋にごま油を熱し、一口大に切った豚バラ肉を入れて色が変わるまで炒める。",
+      "水気を切った大根、人参、ごぼう、里芋を鍋に加えて軽く炒め合わせる。",
+      "だし汁を加えて煮立て、アクを取りながら野菜が柔らかくなるまで弱火〜中火で約10分煮る。",
+      "別のフライパンか魚焼きグリルで塩鮭の切り身を両面がこんがりとするまで香ばしく焼く。",
+      "豚汁の鍋に豆腐を加え、火を弱めて味噌を溶かし入れる。最後に長ネギを加え、ひと煮立ちさせたら火を止める。",
+      "器に豚汁を盛り付け、焼いた塩鮭と白ごはんを一緒に添えて定食の形に整える。"
+    ],
+    "reason": "外気が非常に冷え込む曇りの日に、熱々の豚汁で体温を上げることができます。スーパーで手に入りやすい手頃な食材で簡単に作れ、予算も十分に抑えられるため留学生にもおすすめです。",
+    "recommendationReason": "外気が非常に冷え込む曇りの日に、熱々の豚汁で体温を上げることができます。スーパーで手に入りやすい手頃な食材で簡単に作れ、予算も十分に抑えられるため留学生にもおすすめです。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:47:05.747Z"
+  },
+  {
+    "id": "discovered-20261214-e381bfe3819d",
+    "name": "みそ煮込みうどん",
+    "nameJa": "みそ煮込みうどん",
+    "description": "寒い日にぴったりの愛知県の郷土料理です。赤みそ仕立ての濃厚なつゆで、うどんを具材と一緒に直接煮込んで作ります。鶏肉や卵、ネギが入ってボリューム満点です。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 25,
+    "calories": 650,
+    "budget": 650,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/gbb038a69b4cd12a499cbd913c48bc0310f8ee53c7286e13f936d38ea0caf3b5f0a78331337caffd9d307778ac4848c132ed36a917099b6a079379771140f28d4_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/gbb038a69b4cd12a499cbd913c48bc0310f8ee53c7286e13f936d38ea0caf3b5f0a78331337caffd9d307778ac4848c132ed36a917099b6a079379771140f28d4_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/beef-noodle-soup-food-meal-bowl-4489796/",
+      "author": "LAWJR",
+      "tags": "beef, noodle, soup, food, meal, bowl, chinese, cuisine, asian, lunch, delicious, udon, broth, dish, meat, udon, udon, udon, udon, udon",
+      "imageId": 4489796,
+      "searchKeyword": "Japanese udon noodle soup food",
+      "matchedTags": [
+        "udon",
+        "noodle",
+        "soup"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "ゆでうどん",
+        "amount": "1玉"
+      },
+      {
+        "name": "鶏もも肉",
+        "amount": "80g"
+      },
+      {
+        "name": "長ネギ",
+        "amount": "1/2本"
+      },
+      {
+        "name": "油揚げ",
+        "amount": "1枚"
+      },
+      {
+        "name": "椎茸",
+        "amount": "1枚"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      },
+      {
+        "name": "水",
+        "amount": "400ml"
+      },
+      {
+        "name": "和風だし（顆粒）",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ2.5"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "鶏もも肉は一口大に切り、長ネギは斜め切りにします。油揚げは短冊切りにし、椎茸は薄切りにします。",
+      "鍋に水と和風だしを入れて火にかけ、沸騰したら鶏もも肉、油揚げ、椎茸、長ネギを加えます。",
+      "具材に火が通ったら、味噌とみりんを溶かし入れます。",
+      "ゆでうどんをそのまま鍋に加え、中火で約3分間煮込みます。",
+      "最後に卵を割り入れ、お好みの固さになるまで蓋をして加熱したら完成です。"
+    ],
+    "reason": "気温が氷点下まで下がる寒い日に、体の中からしっかり温まる熱々の煮込みうどんが最適です。日本のスーパーで手に入る手頃な食材で作ることができます。",
+    "recommendationReason": "気温が氷点下まで下がる寒い日に、体の中からしっかり温まる熱々の煮込みうどんが最適です。日本のスーパーで手に入る手頃な食材で作ることができます。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:47:02.818Z"
+  },
+  {
+    "id": "discovered-20261214-e38282e381a4",
+    "name": "もつ鍋",
+    "nameJa": "もつ鍋",
+    "description": "ぷりぷりの牛もつとたっぷりのキャベツ、ニラをニンニクの効いた醤油ベースのスープで煮込んだ、寒い日にぴったりの博多名物鍋料理です。",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": 2500,
+    "difficulty": "簡単",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "牛もつ（ホルモン）",
+        "amount": "300g"
+      },
+      {
+        "name": "キャベツ",
+        "amount": "1/2玉"
+      },
+      {
+        "name": "ニラ",
+        "amount": "1束"
+      },
+      {
+        "name": "ニンニク",
+        "amount": "2片"
+      },
+      {
+        "name": "赤唐辛子（輪切り）",
+        "amount": "適量"
+      },
+      {
+        "name": "水",
+        "amount": "800ml"
+      },
+      {
+        "name": "鶏ガラスープの素",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ4"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "酒",
+        "amount": "大さじ2"
+      }
+    ],
+    "steps": [
+      "牛もつは沸騰した湯で1分ほどサッと茹で、ザルにあげて余分な脂や汚れを洗い流します。",
+      "キャベツはざく切りにし、ニラは5cm幅に切ります。ニンニクは薄切りにします。",
+      "鍋に水、鶏ガラスープの素、醤油、みりん、酒、薄切りにしたニンニクを入れて火にかけます。",
+      "スープが沸騰したら、下処理をした牛もつを入れます。",
+      "もつに火が通ったら、キャベツとニラを山盛りになるように加え、上から輪切り唐辛子をちらします。",
+      "野菜がしんなりして火が通ったら、出来上がりです。"
+    ],
+    "reason": "気温がマイナス10.3度と非常に厳しい寒さの曇り空の日には、体の中からしっかり温まる熱々のもつ鍋が最適です。スーパーで手に入る材料で簡単に本場の味が楽しめます。",
+    "recommendationReason": "気温がマイナス10.3度と非常に厳しい寒さの曇り空の日には、体の中からしっかり温まる熱々のもつ鍋が最適です。スーパーで手に入る材料で簡単に本場の味が楽しめます。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:47:02.370Z"
+  },
+  {
+    "id": "discovered-20261214-e88289e8b186",
+    "name": "肉豆腐",
+    "nameJa": "肉豆腐",
+    "description": "牛肉と豆腐、長ねぎを甘辛いお出汁でじっくり煮込んだ、寒い曇りの日にぴったりの温かい煮込み料理です。ご飯が進む味わいです。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": 450,
+    "budget": 650,
+    "difficulty": "簡単",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "牛切り落とし肉",
+        "amount": "200g"
+      },
+      {
+        "name": "木綿豆腐",
+        "amount": "1丁"
+      },
+      {
+        "name": "長ねぎ",
+        "amount": "1本"
+      },
+      {
+        "name": "しいたけ",
+        "amount": "2個"
+      },
+      {
+        "name": "水",
+        "amount": "200ml"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1.5"
+      },
+      {
+        "name": "和風だし（顆粒）",
+        "amount": "小さじ1/2"
+      }
+    ],
+    "steps": [
+      "木綿豆腐は食べやすい大きさに切り、長ねぎは斜め切り、しいたけは軸を落として薄切りにします。",
+      "鍋に水、醤油、みりん、砂糖、和風だしを入れて中火で熱し、煮立たせます。",
+      "鍋に長ねぎとしいたけを加え、しんなりするまで2〜3分煮ます。",
+      "牛肉を加えてアクを取りながら色が変わるまで煮ます。",
+      "木綿豆腐を加え、弱火にして落としぶたをし、約10分間味をしみ込ませます。",
+      "器に盛り付けて完成です。"
+    ],
+    "reason": "気温が13.9度と肌寒い曇りの日には、体の中から温まる肉豆腐が最適です。日本のスーパーで手に入りやすい食材だけで簡単に作れ、予算も十分に収まります。",
+    "recommendationReason": "気温が13.9度と肌寒い曇りの日には、体の中から温まる肉豆腐が最適です。日本のスーパーで手に入りやすい食材だけで簡単に作れ、予算も十分に収まります。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:45:45.153Z"
+  },
+  {
+    "id": "discovered-20261214-e8b19ae381ae",
+    "name": "豚の生姜焼き朝食",
+    "nameJa": "豚の生姜焼き朝食",
+    "description": "朝からしっかりエネルギーをチャージできる、日本の定番定食スタイルの生姜焼きです。甘辛いタレと生姜の香りで、ご飯が進む一品です。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 15,
+    "calories": 550,
+    "budget": 650,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/gf6fe3901332382282b16001eb8540a0d5639476bc1de6c3a753f80d8738d1b0c06b46268a925437a28f1a8a8bbc91a1e_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/gf6fe3901332382282b16001eb8540a0d5639476bc1de6c3a753f80d8738d1b0c06b46268a925437a28f1a8a8bbc91a1e_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/plate-lunch-pork-ginger-fried-eggs-84515/",
+      "author": "PublicDomainPictures",
+      "tags": "plate lunch, pork, ginger, fried eggs, dish, food, lunch, lunch, lunch, lunch, lunch, lunch",
+      "imageId": 84515,
+      "searchKeyword": "Japanese pork ginger shogayaki food",
+      "matchedTags": [
+        "pork",
+        "ginger"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "豚肉薄切り",
+        "amount": "150g"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/4個"
+      },
+      {
+        "name": "生姜",
+        "amount": "1片"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1.5"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "酒",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1膳"
+      },
+      {
+        "name": "キャベツの千切り",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "生姜をすりおろし、醤油、みりん、酒と混ぜ合わせてタレを作ります。",
+      "玉ねぎは薄切りにし、豚肉は食べやすい長さに切ります。",
+      "フライパンにサラダ油を熱し、玉ねぎと豚肉を入れて中火で炒めます。",
+      "お肉の色が変わったら、合わせたタレを回し入れます。",
+      "タレが全体にからまり、汁気が少なくなるまで手早く炒め合わせます。",
+      "お皿に千切りキャベツと一緒ルに盛り付け、ご飯と一緒にいただきます。"
+    ],
+    "reason": "今日は曇りで肌寒さを感じる14.1度なので、温かくてスタミナのつく豚の生姜焼きがぴったりです。スーパーで安く手に入る豚肉を使い、短時間で簡単に作れます。",
+    "recommendationReason": "今日は曇りで肌寒さを感じる14.1度なので、温かくてスタミナのつく豚の生姜焼きがぴったりです。スーパーで安く手に入る豚肉を使い、短時間で簡単に作れます。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:35:51.458Z"
+  },
+  {
+    "id": "discovered-20261214-e3818de381ae",
+    "name": "きのこと鶏肉の炊き込みご飯",
+    "nameJa": "きのこと鶏肉の炊き込みご飯",
+    "description": "秋から冬の季節にぴったりの、香り豊かなきのこと鶏肉の炊き込みご飯です。日本のスーパーで手に入る手頃な食材で簡単に作ることができ、心も体も温まる優しい味わいです。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 45,
+    "calories": 420,
+    "budget": 650,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g35da243156d75011ef9002bf3f69b0b059c5ad1750c7310edb737776ee27eadb22dee0ef8acfba1468583d03465fdd73_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g35da243156d75011ef9002bf3f69b0b059c5ad1750c7310edb737776ee27eadb22dee0ef8acfba1468583d03465fdd73_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/egg-bowl-of-rice-japanese-food-food-72285/",
+      "author": "PublicDomainPictures",
+      "tags": "egg, bowl of rice, japanese food, food, donburi, oyakodon, chicken, white back, donburi, donburi, donburi, donburi, oyakodon, oyakodon, oyakodon, oyakodon, oyakodon",
+      "imageId": 72285,
+      "searchKeyword": "Japanese chicken rice bowl food",
+      "matchedTags": [
+        "chicken",
+        "rice",
+        "bowl"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "米",
+        "amount": "2合"
+      },
+      {
+        "name": "鶏もも肉",
+        "amount": "150g"
+      },
+      {
+        "name": "しめじ",
+        "amount": "1パック"
+      },
+      {
+        "name": "まいたけ",
+        "amount": "1パック"
+      },
+      {
+        "name": "人参",
+        "amount": "1/3本"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "酒",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "和風だしの素",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "水",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "米を研いでザルにあげ、30分ほど水気を切っておきます。",
+      "鶏もも肉は一口大の小さめのサイズに切ります。",
+      "しめじとまいたけは石づきを切り落とし、手で食べやすい大きさにほぐします。人参は細切りにします。",
+      "炊飯器の釜に研いだ米を入れ、醤油、みりん、酒、和風だしの素を入れます。そのあと、2合の目盛りまで水を加えて軽く混ぜます。",
+      "水の上に、鶏もも肉、しめじ、まいたけ、人参を重ならないように平らにのせます（混ぜないのがポイントです）。",
+      "通常の炊飯モードで炊き始めます。",
+      "炊き上がったら、底から大きくかき混ぜて茶碗に盛り付けます。"
+    ],
+    "reason": "12月中旬の肌寒い曇りの日に、炊きたての温かいご飯とだしの香りでホッと一息つけるからです。予算も手頃で、日本の自炊生活初心者でも失敗せずに美味しく作れます。",
+    "recommendationReason": "12月中旬の肌寒い曇りの日に、炊きたての温かいご飯とだしの香りでホッと一息つけるからです。予算も手頃で、日本の自炊生活初心者でも失敗せずに美味しく作れます。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:35:49.874Z"
+  },
+  {
+    "id": "discovered-20261214-e381b6e3828a",
+    "name": "ぶり大根",
+    "nameJa": "ぶり大根",
+    "description": "脂ののったぶりと、だしがしっかりしみた大根の組み合わせが絶品の、日本の伝統的な煮物料理です。",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 45,
+    "calories": 420,
+    "budget": 980,
+    "difficulty": "普通",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "ぶり切り身",
+        "amount": "2切れ"
+      },
+      {
+        "name": "大根",
+        "amount": "1/2本"
+      },
+      {
+        "name": "生姜",
+        "amount": "1片"
+      },
+      {
+        "name": "水",
+        "amount": "300ml"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "酒",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "大根は皮を厚めにむき、2cm幅の半月切りまたはイチョウ切りにします。",
+      "耐熱容器に大根を入れ、ラップをかけて電子レンジ（600W）で約5分加熱して柔らかくします。",
+      "ぶりは一口大に切り、熱湯をサッとかけてから冷水にとり、ウロコや血合いを洗い流して臭みを取ります。",
+      "生姜は薄切りにします。",
+      "鍋に水、醤油、酒、みりん、砂糖、生姜を入れて火にかけます。",
+      "煮立ったら、ぶりと大根を入れます。",
+      "落とし蓋をして、中火で約20分間、汁気が少なくなるまで煮含めます。",
+      "器に盛り付けて完成です。"
+    ],
+    "reason": "12月中旬の少し肌寒い曇りの日には、体を芯から温めてくれる温かい煮物がぴったりです。スーパーで手に入りやすい食材で簡単に作れます。",
+    "recommendationReason": "12月中旬の少し肌寒い曇りの日には、体を芯から温めてくれる温かい煮物がぴったりです。スーパーで手に入りやすい食材で簡単に作れます。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:22:38.742Z"
+  },
+  {
+    "id": "discovered-20261214-e381bbe38186",
+    "name": "ほうれん草とベーコンの洋風たまご雑炊",
+    "nameJa": "ほうれん草とベーコンの洋風たまご雑炊",
+    "description": "肌寒い曇りの朝にぴったりの、ご飯とコンソメで作る簡単な洋風雑炊です。ベーコンの旨みとバターのコクが溶け込んだスープに、ほうれん草と卵を加えて栄養バランスも抜群です。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 15,
+    "calories": 320,
+    "budget": 350,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g2f6a0f5d4551d4ae25a389461c97046b48170fcca6a872e6536c39d8b54e53f2f9c5262afe899bdf6fc30bdf1305aa3d8cef71a2bb2d34972ec6f5a0846d49e6_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g2f6a0f5d4551d4ae25a389461c97046b48170fcca6a872e6536c39d8b54e53f2f9c5262afe899bdf6fc30bdf1305aa3d8cef71a2bb2d34972ec6f5a0846d49e6_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/breakfast-fried-eggs-meal-egg-food-848313/",
+      "author": "JillWellington",
+      "tags": "breakfast, fried eggs, meal, egg, food, plate, healthy, toast, delicious, fresh, protein, morning, breakfast, breakfast, breakfast, breakfast, breakfast, food, toast, protein, protein, protein, mornin",
+      "imageId": 848313,
+      "searchKeyword": "Japanese egg breakfast food plate",
+      "matchedTags": [
+        "breakfast",
+        "plate"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "ご飯",
+        "amount": "150g"
+      },
+      {
+        "name": "ベーコン",
+        "amount": "2枚"
+      },
+      {
+        "name": "ほうれん草",
+        "amount": "2株"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      },
+      {
+        "name": "水",
+        "amount": "300ml"
+      },
+      {
+        "name": "コンソメ（顆粒）",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "こしょう",
+        "amount": "少々"
+      },
+      {
+        "name": "バター",
+        "amount": "10g"
+      }
+    ],
+    "steps": [
+      "ほうれん草は水洗いして根元を切り落とし、3cm幅に切る。ベーコンは1cm幅の細切りにする。",
+      "鍋に水300mlとコンソメを入れて火にかけ、沸騰したらベーコンとほうれん草を加える。",
+      "野菜がしんなりしたら、冷やご飯（または温かいご飯）をざるに入れてサッと水洗いし、ぬめりを取ってから鍋に入れる。",
+      "中火で2〜3分煮込み、塩とこしょうで味を調える。",
+      "溶き卵を回し入れ、ふんわりと固まったら火を止める。",
+      "仕上げにバターを加え、軽く混ぜてから器に盛り付ける。"
+    ],
+    "reason": "気温が14.3度と少し肌寒い曇りの日には、温かいスープで体の中から温まる洋風雑炊がおすすめです。日本のスーパーで手に入る手頃な食材だけで作れて、調理も簡単なので忙しい朝にぴったりです。",
+    "recommendationReason": "気温が14.3度と少し肌寒い曇りの日には、温かいスープで体の中から温まる洋風雑炊がおすすめです。日本のスーパーで手に入る手頃な食材だけで作れて、調理も簡単なので忙しい朝にぴったりです。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:22:38.640Z"
+  },
+  {
+    "id": "discovered-20261214-e784bce3818d",
+    "name": "焼きそば",
+    "nameJa": "焼きそば",
+    "description": "シンプルでボリューム満点の中華風焼きそば。手軽に作れて、忙しい昼食にぴったりです。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": null,
+    "budget": 2000,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g97a7a6cf7d4a8335af4e68515c347bcf724d6ca10b0fc42c07b5759c10161541a9aa145959973cd50039f1ca63b02a3948692698c6d02c0bf75de4fab43ab63f_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g97a7a6cf7d4a8335af4e68515c347bcf724d6ca10b0fc42c07b5759c10161541a9aa145959973cd50039f1ca63b02a3948692698c6d02c0bf75de4fab43ab63f_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/yakisoba-noodles-japanese-food-dish-6405452/",
+      "author": "subarasikiai",
+      "tags": "yakisoba, noodles, japanese food, dish, stir fried, food, cuisine, meal, delicious, bowl, yakisoba, yakisoba, yakisoba, yakisoba, yakisoba",
+      "imageId": 6405452,
+      "searchKeyword": "yakisoba Japanese stir fried noodles food",
+      "matchedTags": [
+        "yakisoba",
+        "stir",
+        "fried",
+        "noodles"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "焼きそば麺",
+        "amount": "200g"
+      },
+      {
+        "name": "豚肉薄切り",
+        "amount": "100g"
+      },
+      {
+        "name": "キャベツ",
+        "amount": "1/4個"
+      },
+      {
+        "name": "人参",
+        "amount": "1/4本"
+      },
+      {
+        "name": "もやし",
+        "amount": "50g"
+      },
+      {
+        "name": "青ねぎ",
+        "amount": "1本"
+      },
+      {
+        "name": "油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "料理酒",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "小さじ2"
+      },
+      {
+        "name": "ケチャップ",
+        "amount": "大さじ2"
+      }
+    ],
+    "steps": [
+      "キャベツはざく切り、人参は千切りにする。青ねぎは小口切りにする。",
+      "フライパンに油を熱し、豚肉を炒める。肉の色が変わったらキャベツと人参を加えて炒める。",
+      "もやしを加えてさらに炒め、全体に火が通ったら焼きそば麺を投入する。",
+      "ソース（醤油、みりん、料理酒、砂糖、ケチャップ）を混ぜてフライパンに回し入れ、全体をよく混ぜ合わせながら炒める。",
+      "仕上げに青ねぎを散らし、火を止めて皿に盛る。"
+    ],
+    "reason": "具材を切るだけで、調理時間が短く、栄養バランスも良い。",
+    "recommendationReason": "具材を切るだけで、調理時間が短く、栄養バランスも良い。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:22:36.888Z"
+  },
+  {
+    "id": "discovered-20261214-e3818ae5a5bd",
+    "name": "お好み焼き",
+    "nameJa": "お好み焼き",
+    "description": "日本の代表的な鉄板料理の一つで、キャベツや豚肉などの具材を小麦粉の生地に混ぜて焼く、ボリューム満点のランチに最適な料理です。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": 8000,
+    "difficulty": "中",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "キャベツ",
+        "amount": "150g（みじん切り）"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      },
+      {
+        "name": "薄力粉",
+        "amount": "50g"
+      },
+      {
+        "name": "水",
+        "amount": "100ml"
+      },
+      {
+        "name": "豚バラ肉",
+        "amount": "80g（薄切り）"
+      },
+      {
+        "name": "青ねぎ",
+        "amount": "1本（小口切り）"
+      },
+      {
+        "name": "天かす",
+        "amount": "20g"
+      },
+      {
+        "name": "紅しょうが",
+        "amount": "10g"
+      },
+      {
+        "name": "お好み焼きソース",
+        "amount": "適量"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "青のり",
+        "amount": "少々"
+      },
+      {
+        "name": "鰹節",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. キャベツをみじん切りにし、ボウルに入れる。",
+      "2. 卵を割り入れ、薄力粉と水を加えてよく混ぜる。",
+      "3. 生地ができたら、キャベツを加えてさらに混ぜる。",
+      "4. フライパンを中火で熱し、油を少量ひく。",
+      "5. 生地を丸く広げ、上に豚バラ肉を並べる。",
+      "6. 約3分ほど焼いたら、ひっくり返し、裏面も焼く。",
+      "7. さらに約2分焼いたら、青ねぎ、天かす、紅しょうがを散らす。",
+      "8. さらに1分ほど焼き、皿に盛り付ける。",
+      "9. お好み焼きソースとマヨネーズをかけ、青のりと鰹節を振りかけて完成。"
+    ],
+    "reason": "寒い季節に温かくて満足感が高く、手軽に作れるので学生や忙しい方におすすめです。",
+    "recommendationReason": "寒い季節に温かくて満足感が高く、手軽に作れるので学生や忙しい方におすすめです。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:22:36.044Z"
+  },
+  {
+    "id": "discovered-20261214-e8b19ae6b181",
+    "name": "豚汁と温玉ごはんの朝食",
+    "nameJa": "豚汁と温玉ごはんの朝食",
+    "description": "具だくさんの豚汁と、温玉をのせたごはんの心も体も温まる朝食セットです。マイナス10度を超える寒い朝に、根菜たっぷりの温かいスープが冷え切った体を芯から温めてくれます。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 25,
+    "calories": 480,
+    "budget": 450,
+    "difficulty": "簡単",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "豚肉薄切り",
+        "amount": "80g"
+      },
+      {
+        "name": "大根",
+        "amount": "60g"
+      },
+      {
+        "name": "人参",
+        "amount": "40g"
+      },
+      {
+        "name": "ごぼう",
+        "amount": "30g"
+      },
+      {
+        "name": "長ネギ",
+        "amount": "1/4本"
+      },
+      {
+        "name": "木綿豆腐",
+        "amount": "1/4丁"
+      },
+      {
+        "name": "ごま油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "だし汁",
+        "amount": "400ml"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ1.5"
+      },
+      {
+        "name": "ごはん",
+        "amount": "1膳"
+      },
+      {
+        "name": "温泉卵",
+        "amount": "1個"
+      }
+    ],
+    "steps": [
+      "大根と人参はイチョウ切りにし、ごぼうは薄い斜め切りにして水にさらす。長ネギは小口切り、豆腐は一口大に切る。",
+      "鍋にごま油を熱し、食べやすい大きさに切った豚肉を入れて色が変わるまで炒める。",
+      "水気をきったごぼう、大根、人参を加えてさらに中火で炒め合わせる。",
+      "だし汁を加え、沸騰したらアクを取りながら野菜が柔らかくなるまで弱火〜中火で約10分煮る。",
+      "豆腐を加え、ひと煮立ちさせたら火を止めて味噌を溶かし入れる。",
+      "器に盛り付け、小口切りの長ネギを散らす。温かいごはんに温泉卵をのせて、一緒に食卓に出す。"
+    ],
+    "reason": "外が曇りで厳しい寒さの朝には、豚肉とたっぷりの根菜が入った栄養満点の豚汁が最適です。日本のスーパーで簡単に揃う手頃な食材で作れ、予算も十分に収まります。",
+    "recommendationReason": "外が曇りで厳しい寒さの朝には、豚肉とたっぷりの根菜が入った栄養満点の豚汁が最適です。日本のスーパーで簡単に揃う手頃な食材で作れ、予算も十分に収まります。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:47:02.925Z"
+  },
+  {
+    "id": "discovered-20261214-e9af96e381ae",
+    "name": "鯖の味噌煮",
+    "nameJa": "鯖の味噌煮",
+    "description": "香ばしい味噌と甘辛いタレが絡む鯖の味噌煮。ごはんが進む一品です。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": null,
+    "difficulty": "中級",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "鯖の切り身",
+        "amount": "2枚"
+      },
+      {
+        "name": "だし汁",
+        "amount": "200ml"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "しょうが",
+        "amount": "1かけ（みじん切り）"
+      },
+      {
+        "name": "ごはん",
+        "amount": "2合"
+      },
+      {
+        "name": "ねぎ",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "鯖の切り身は余分な水気をキッチンペーパーで拭き取ります。",
+      "鍋にだし汁、味噌、みりん、砂糖、醤油、みじん切りにしたしょうがを入れ、中火で温めます。",
+      "だし汁が温まったら、鯖の切り身を入れ、蓋をして弱火で10〜12分煮ます。",
+      "鯖に火が通り、タレがとろりとしてきたら、火を止めて5分ほど置きます。",
+      "ごはんを盛り、上に煮た鯖を乗せ、ねぎを散らして完成です。"
+    ],
+    "reason": "寒い日でも温まる味噌の風味と、手軽に作れるのでおすすめです。",
+    "recommendationReason": "寒い日でも温まる味噌の風味と、手軽に作れるのでおすすめです。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:59:38.131Z"
+  },
+  {
+    "id": "discovered-20261214-e8a6aae5ad90",
+    "name": "親子丼",
+    "nameJa": "親子丼",
+    "description": "鶏肉と卵をたっぷり使った、甘辛いタレで味付けした丼物です。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": null,
+    "budget": 5000,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g4bcdafda9a11dee95c204dec6a9b96d32c31baca2e36d4d94d5f3e5d2fd5af1776a8a0b5fd4199fdefb18cb667665ddd_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g4bcdafda9a11dee95c204dec6a9b96d32c31baca2e36d4d94d5f3e5d2fd5af1776a8a0b5fd4199fdefb18cb667665ddd_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/egg-bowl-of-rice-japanese-food-food-72285/",
+      "author": "PublicDomainPictures",
+      "tags": "egg, bowl of rice, japanese food, food, donburi, oyakodon, chicken, white back, donburi, donburi, donburi, donburi, oyakodon, oyakodon, oyakodon, oyakodon, oyakodon",
+      "imageId": 72285,
+      "searchKeyword": "Japanese oyakodon chicken egg rice bowl food",
+      "matchedTags": [
+        "oyakodon",
+        "chicken",
+        "rice",
+        "bowl"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "鶏もも肉",
+        "amount": "200g"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "ねぎ",
+        "amount": "1/2本"
+      },
+      {
+        "name": "だし汁",
+        "amount": "200ml"
+      },
+      {
+        "name": "醤油",
+        "amount": "2大さじ"
+      },
+      {
+        "name": "みりん",
+        "amount": "2大さじ"
+      },
+      {
+        "name": "砂糖",
+        "amount": "1大さじ"
+      },
+      {
+        "name": "片栗粉",
+        "amount": "1小さじ"
+      },
+      {
+        "name": "ごま油",
+        "amount": "1大さじ"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "しょうが（みじん切り）",
+        "amount": "1小さじ"
+      },
+      {
+        "name": "白ごま",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. 鶏もも肉は一口大に切り、塩を振って下味をつける。",
+      "2. フライパンにごま油を熱し、鶏肉を炒める。色が変わったら、だし汁、醤油、みりん、砂糖を加えて煮立たせる。",
+      "3. 片栗粉を水で溶き、フライパンに回し入れ、とろみをつける。",
+      "4. 卵を割り入れ、半熟に仕上げる。全体がとろみづくったら火を止める。",
+      "5. 器にご飯を盛り、炒めた鶏肉と卵をのせる。",
+      "6. ねぎを散らし、白ごまを振りかけて完成。"
+    ],
+    "reason": "寒い日でも温まる、手軽に作れて栄養バランスも◎",
+    "recommendationReason": "寒い日でも温まる、手軽に作れて栄養バランスも◎",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:15:04.200Z"
+  },
+  {
+    "id": "discovered-20261214-e9b68fe381ae",
+    "name": "鶏の唐揚げ定食",
+    "nameJa": "鶏の唐揚げ定食",
+    "description": "サクサクの衣とジューシーな肉が絶妙にマッチした、定番の鶏の唐揚げをご飯と一緒に楽しむ定食です。手軽に作れて、忙しいランチタイムにぴったりです。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": 3000,
+    "difficulty": "中",
+    "image": "https://pixabay.com/get/g905a4058f9dfed31627df5fe9739516764c664094d10f1b47dd1640de5e92947024d9f4a600d4506b1c9ffe8faf296d5161aad62fc0ea011e35ad534c06d487b_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g905a4058f9dfed31627df5fe9739516764c664094d10f1b47dd1640de5e92947024d9f4a600d4506b1c9ffe8faf296d5161aad62fc0ea011e35ad534c06d487b_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/chicken-karaage-japanese-food-5644762/",
+      "author": "juno1412",
+      "tags": "chicken, karaage, japanese food, fried chicken, chicken crab, rice, asia, karaage, karaage, karaage, karaage, karaage",
+      "imageId": 5644762,
+      "searchKeyword": "Japanese karaage fried chicken food plate",
+      "matchedTags": [
+        "karaage",
+        "fried",
+        "chicken"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "鶏もも肉（骨なし）",
+        "amount": "500g"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "酒",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "しょうが（すりおろし）",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "にんにく（すりおろし）",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1/2"
+      },
+      {
+        "name": "胡椒",
+        "amount": "少々"
+      },
+      {
+        "name": "小麦粉",
+        "amount": "50g"
+      },
+      {
+        "name": "片栗粉",
+        "amount": "100g"
+      },
+      {
+        "name": "揚げ油",
+        "amount": "200ml"
+      }
+    ],
+    "steps": [
+      "1. 鶏もも肉を一口大に切り、ボウルに入れる。",
+      "2. 醤油、みりん、酒、すりおろししょうが・にんにく、塩、胡椒を加えてよく混ぜ、鶏肉を30分ほど漬け込む。",
+      "3. 別のボウルで小麦粉と片栗粉を混ぜ、漬けた鶏肉を取り出して粉をまぶす。",
+      "4. フライパンに揚げ油を200ml入れ、170〜180℃に熱する。鶏肉を数枚ずつ入れ、表面がきつね色になるまで揚げる（片面約3〜4分）。",
+      "5. 揚げたら油を切り、皿に盛る。",
+      "6. ご飯と一緒に盛り付け、好みでレモン汁やタレを添える。"
+    ],
+    "reason": "寒い日でも食欲をそそる温かい唐揚げと、ご飯と野菜で栄養バランスも◎。家庭で簡単に作れるので、忙しい学生やサラリーマンにもおすすめです。",
+    "recommendationReason": "寒い日でも食欲をそそる温かい唐揚げと、ご飯と野菜で栄養バランスも◎。家庭で簡単に作れるので、忙しい学生やサラリーマンにもおすすめです。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:58:55.279Z"
+  },
+  {
+    "id": "discovered-20261214-e6a285e3818a",
+    "name": "梅おにぎり",
+    "nameJa": "梅おにぎり",
+    "description": "シンプルで爽やかな梅の酸味とほんのり甘味がご飯と相性抜群の朝食にぴったりなおにぎりです。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": 2000,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/gb942aeb94cce655cd73ca0a9cd319c35848a568f6eb02dd553ba84bc978fb46e2ae2afdeb4802624c0eff74b88f7fa7c552fd044184e4a27f3c1d02d030efc9b_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/gb942aeb94cce655cd73ca0a9cd319c35848a568f6eb02dd553ba84bc978fb46e2ae2afdeb4802624c0eff74b88f7fa7c552fd044184e4a27f3c1d02d030efc9b_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/rice-ball-japanese-cuisine-dish-6511221/",
+      "author": "subarasikiai",
+      "tags": "rice ball, japanese cuisine, dish, onigiri, food, onigiri, onigiri, onigiri, onigiri, onigiri",
+      "imageId": 6511221,
+      "searchKeyword": "Japanese onigiri rice balls food",
+      "matchedTags": [
+        "onigiri",
+        "rice"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "米（ご飯）",
+        "amount": "2合 (約400g)"
+      },
+      {
+        "name": "水",
+        "amount": "適量（米の量に合わせる）"
+      },
+      {
+        "name": "塩",
+        "amount": "ひとつまみ"
+      },
+      {
+        "name": "梅干し",
+        "amount": "3個（種を取り除き、細かく刻む）"
+      },
+      {
+        "name": "みりん",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "海苔",
+        "amount": "2枚"
+      }
+    ],
+    "steps": [
+      "米を研いで、炊飯器で炊く。炊き上がったら、温かいうちに塩をひとつまみ振り混ぜる。",
+      "梅干しは種を取り除き、細かく刻む。みりんと醤油を加えて軽く混ぜ、味を調える。",
+      "炊きたてご飯をボウルに入れ、刻んだ梅のタレを加えて全体をよく混ぜる。",
+      "手に水を少しつけて、適量のご飯を取り、手のひらで軽く丸める。",
+      "丸めたご飯を軽く押し、海苔で包む。海苔の端を少し水で濡らして密着させる。",
+      "完成した梅おにぎりを皿に盛り、好みで追加の梅タレを添えて食べる。"
+    ],
+    "reason": "梅の酸味が食欲をそそり、手軽に作れるので忙しい朝に最適です。",
+    "recommendationReason": "梅の酸味が食欲をそそり、手軽に作れるので忙しい朝に最適です。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:11:26.628Z"
+  },
+  {
+    "id": "discovered-20261214-e7b48de8b186",
+    "name": "納豆キムチチーズ丼",
+    "nameJa": "納豆キムチチーズ丼",
+    "description": "納豆にピリ辛のキムチととろけるチーズを合わせた、電子レンジで簡単に作れる栄養満点の温かい丼です。寒い朝でも体を温めてくれます。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 5,
+    "calories": 450,
+    "budget": 300,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g94c71b5eb0a955dbadb9db4c9b6b9649a391d49505514d9d960567abd2d2d31728eeef52a19a5d6d468b01b89875d934bff362f6f212fe8a12539ca8af9b2571_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g94c71b5eb0a955dbadb9db4c9b6b9649a391d49505514d9d960567abd2d2d31728eeef52a19a5d6d468b01b89875d934bff362f6f212fe8a12539ca8af9b2571_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/natto-rice-food-japanese-breakfast-6109813/",
+      "author": "魔理沙のズボラ飯",
+      "tags": "natto, rice, food, japanese breakfast, japanese food, dish, chopsticks, bowl, delicious, natto, natto, natto, natto, natto, japanese breakfast, japanese breakfast",
+      "imageId": 6109813,
+      "searchKeyword": "Japanese natto fermented soybeans rice bowl food",
+      "matchedTags": [
+        "natto",
+        "rice",
+        "bowl"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "ご飯",
+        "amount": "1杯"
+      },
+      {
+        "name": "納豆",
+        "amount": "1パック"
+      },
+      {
+        "name": "キムチ",
+        "amount": "50g"
+      },
+      {
+        "name": "ピザ用チーズ",
+        "amount": "30g"
+      },
+      {
+        "name": "付属のタレ",
+        "amount": "1袋"
+      },
+      {
+        "name": "刻みネギ",
+        "amount": "お好みで"
+      }
+    ],
+    "steps": [
+      "温かいご飯を茶碗または丼ぶりに盛ります。",
+      "納豆によく付属のタレを混ぜ合わせます。",
+      "ご飯の上に味付けした納豆とキムチをのせます。",
+      "その上からピザ用チーズをちらします。",
+      "電子レンジ（500W）で約1分、チーズがとろけるまで加熱します。",
+      "お好みで刻みネギをちらして、よく混ぜてからお召し上がりください。"
+    ],
+    "reason": "曇りで少し肌寒い朝にぴったりな、発酵食品の旨味たっぷりでスタミナがつく簡単朝食です。日本のスーパーで安く買える食材だけで作れます。",
+    "recommendationReason": "曇りで少し肌寒い朝にぴったりな、発酵食品の旨味たっぷりでスタミナがつく簡単朝食です。日本のスーパーで安く買える食材だけで作れます。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T04:58:37.682Z"
+  },
+  {
+    "id": "discovered-20261214-e9aeade381ae",
+    "name": "鮭の塩焼き定食",
+    "nameJa": "鮭の塩焼き定食",
+    "description": "塩でシンプルに味付けした鮭の塩焼きに、ご飯、味噌汁、サラダを添えた、心も体も満足できる定番のランチです。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": 700,
+    "budget": 3000,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g4a854ffc80745f4ca0df98aa310b68c6cc306821182d70695e1caa22ff94aa4014cece1db79d3a2631761f3c6250264bc34716932e1a765f89e0367bc778aca8_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g4a854ffc80745f4ca0df98aa310b68c6cc306821182d70695e1caa22ff94aa4014cece1db79d3a2631761f3c6250264bc34716932e1a765f89e0367bc778aca8_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/new-years-eve-salmon-fish-seafood-518032/",
+      "author": "cattalin",
+      "tags": "new year's eve, salmon, fish, seafood, veggies, nature, salad, meal, dish, plate, food, cuisine, Tasmania, Strahan, Australia",
+      "imageId": 518032,
+      "searchKeyword": "Japanese grilled salmon food plate",
+      "matchedTags": [
+        "salmon",
+        "plate"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "鮭の切り身",
+        "amount": "200g"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1合（約150g）"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "だし汁",
+        "amount": "200ml"
+      },
+      {
+        "name": "絹ごし豆腐",
+        "amount": "50g"
+      },
+      {
+        "name": "干し椎茸",
+        "amount": "1枚"
+      },
+      {
+        "name": "みつば",
+        "amount": "適量"
+      },
+      {
+        "name": "きゅうり",
+        "amount": "1本"
+      },
+      {
+        "name": "人参",
+        "amount": "1/4本"
+      },
+      {
+        "name": "ごま油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "みりん",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "小さじ1/2"
+      },
+      {
+        "name": "酢",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "胡椒",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "鮭に塩を振り、10分ほど置いて余分な水分を出す。",
+      "フライパンに油を熱し、鮭を皮面を下にして中火で焼く。両面がきつね色になったら取り出す。",
+      "だし汁を温め、味噌を溶かし、豆腐と椎茸を加えて軽く煮る。最後にみつばを散らす。",
+      "きゅうりと人参は千切りにし、酢、醤油、砂糖、ごま油、塩、胡椒で作ったドレッシングで和える。",
+      "ご飯を炊き、皿に盛り付ける。鮭を上にのせ、味噌汁とサラダを添える。"
+    ],
+    "reason": "シンプルで手軽に作れ、鮭の旨味と塩のコクがご飯と相性抜群。寒い季節でも温かく食べられるのでおすすめです。",
+    "recommendationReason": "シンプルで手軽に作れ、鮭の旨味と塩のコクがご飯と相性抜群。寒い季節でも温かく食べられるのでおすすめです。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T05:11:27.118Z"
+  },
+  {
+    "id": "discovered-20261214-e7899be4b8bc",
+    "name": "牛丼",
+    "nameJa": "牛丼",
+    "description": "ご飯に甘辛いタレと柔らかい牛肉をのせた、誰でも簡単に作れる定番の日本の昼食メニューです。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": null,
+    "budget": null,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g0a9f468dccc58ec3f2684d6238fac5d55058fe2f5563712226f91fd718b39be1639c67a44adf602c11efd5a44b603b6dabeaaf80259a697808e64fde20704da7_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g0a9f468dccc58ec3f2684d6238fac5d55058fe2f5563712226f91fd718b39be1639c67a44adf602c11efd5a44b603b6dabeaaf80259a697808e64fde20704da7_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/beef-egg-japanese-don-rice-bowl-7953649/",
+      "author": "CohesionSingapore",
+      "tags": "beef, egg, japanese don, rice bowl, beef bowl, japanese food, japanese cuisine, food sg, gyudon, onsen egg",
+      "imageId": 7953649,
+      "searchKeyword": "Japanese gyudon beef rice bowl food",
+      "matchedTags": [
+        "gyudon",
+        "beef",
+        "rice",
+        "bowl"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "牛薄切り肉",
+        "amount": "200g"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1個 (約150g)"
+      },
+      {
+        "name": "だし汁",
+        "amount": "200ml"
+      },
+      {
+        "name": "醤油",
+        "amount": "50ml"
+      },
+      {
+        "name": "みりん",
+        "amount": "30ml"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "ごま油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "ねぎ（小口切り）",
+        "amount": "適量"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1合 (180ml)"
+      }
+    ],
+    "steps": [
+      "玉ねぎを薄切りにする。",
+      "フライパンにごま油を熱し、玉ねぎを炒める。",
+      "玉ねぎがしんなりしたら牛肉を加えて炒める。",
+      "だし汁、醤油、みりん、砂糖を加えて煮立たせる。",
+      "5分ほど煮込んで味をなじませる。",
+      "塩で味を調える。",
+      "皿にご飯を盛り、上から牛肉とタレをかける。",
+      "ねぎを散らして完成。"
+    ],
+    "reason": "忙しい日でも短時間で作れるし、栄養バランスも良く、家族みんなに人気の一品です。",
+    "recommendationReason": "忙しい日でも短時間で作れるし、栄養バランスも良く、家族みんなに人気の一品です。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-14T04:58:30.295Z"
+  },
+  {
+    "id": "discovered-20261210-e9b68fe381ae",
+    "name": "鶏の照り焼き丼",
+    "nameJa": "鶏の照り焼き丼",
+    "description": "温かいご飯に鶏肉の甘辛い照り焼きソースをかけた、シンプルで満足感のある定番ランチです。",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 25,
+    "calories": null,
+    "budget": 3500,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g361528c0585f36532952e5654e29cec74ab28348eab4cc52b913452fa365376dbafee6793cc80e01a7cfdfb94e37d9c683a267d34a022a4d8b7a9ab14ac17f0f_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g361528c0585f36532952e5654e29cec74ab28348eab4cc52b913452fa365376dbafee6793cc80e01a7cfdfb94e37d9c683a267d34a022a4d8b7a9ab14ac17f0f_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/chicken-teriyaki-sauce-8091825/",
+      "author": "GastroFotos",
+      "tags": "chicken, teriyaki sauce, chicken breast, rice, asian, food, meal, cuisine",
+      "imageId": 8091825,
+      "searchKeyword": "Japanese teriyaki chicken rice bowl food",
+      "matchedTags": [
+        "teriyaki",
+        "chicken",
+        "rice"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "鶏もも肉",
+        "amount": "200g"
+      },
+      {
+        "name": "しょうゆ",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "料理酒",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "にんにく",
+        "amount": "1片（みじん切り）"
+      },
+      {
+        "name": "しょうが",
+        "amount": "1片（みじん切り）"
+      },
+      {
+        "name": "ごま油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "ねぎ",
+        "amount": "適量（小口切り）"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1膳"
+      },
+      {
+        "name": "だし汁",
+        "amount": "100ml"
+      },
+      {
+        "name": "白ごま",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. 鶏もも肉を一口大に切り、軽く塩を振って下味をつける。",
+      "2. フライパンにごま油を熱し、鶏肉を皮目から焼く。皮がパリッとしたら裏返し、火が通るまで焼く。",
+      "3. みじん切りにしたにんにくとしょうがを加えて香りが立つまで炒める。",
+      "4. しょうゆ、みりん、砂糖、料理酒、だし汁を加え、弱火で煮詰める。ソースがとろりと厚くなるまで煮る。",
+      "5. ソースが煮詰まったら鶏肉に絡め、全体に味が馴染むように混ぜる。",
+      "6. 器にご飯を盛り、上に照り焼き鶏肉を乗せる。",
+      "7. ねぎを散らし、白ごまをふりかけて完成。"
+    ],
+    "reason": "寒い10℃の天気にぴったり。鶏肉の旨味と照り焼きソースの甘みが体を温め、手軽に作れるので忙しい学生にもおすすめです。",
+    "recommendationReason": "寒い10℃の天気にぴったり。鶏肉の旨味と照り焼きソースの甘みが体を温め、手軽に作れるので忙しい学生にもおすすめです。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-10T01:20:04.387Z"
+  },
+  {
+    "id": "discovered-20261210-e7899be4b8bc",
+    "name": "牛丼",
+    "nameJa": "牛丼",
+    "description": "シンプルで家庭的な牛肉と玉ねぎを甘辛いタレで煮込み、ごはんにのせた丼物です。忙しい平日の夕食にぴったり。",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 25,
+    "calories": null,
+    "budget": null,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/ge93584806a6182d26231266910800c801b5b421ea7f323b16fc7e07a150dbf345b4a17c354fd49ae2635e5b5669812b1840b1f8d8fc33c071d212a34bd6c1c18_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/ge93584806a6182d26231266910800c801b5b421ea7f323b16fc7e07a150dbf345b4a17c354fd49ae2635e5b5669812b1840b1f8d8fc33c071d212a34bd6c1c18_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/beef-egg-japanese-don-rice-bowl-7953649/",
+      "author": "CohesionSingapore",
+      "tags": "beef, egg, japanese don, rice bowl, beef bowl, japanese food, japanese cuisine, food sg, gyudon, onsen egg",
+      "imageId": 7953649,
+      "searchKeyword": "Japanese gyudon beef rice bowl food",
+      "matchedTags": [
+        "gyudon",
+        "beef",
+        "rice",
+        "bowl"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "牛薄切り肉",
+        "amount": "200g"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1個"
+      },
+      {
+        "name": "だし汁",
+        "amount": "200ml"
+      },
+      {
+        "name": "醤油",
+        "amount": "50ml"
+      },
+      {
+        "name": "みりん",
+        "amount": "30ml"
+      },
+      {
+        "name": "砂糖",
+        "amount": "10g"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "ごはん",
+        "amount": "2合"
+      },
+      {
+        "name": "青ねぎ",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "玉ねぎは薄切りにします。",
+      "フライパンにサラダ油を熱し、玉ねぎを炒めます。軽く色がつくまで中火で炒める。",
+      "牛薄切り肉を加え、炒めながら色が変わるまで調理します。",
+      "だし汁、醤油、みりん、砂糖をフライパンに入れ、全体を混ぜます。",
+      "沸騰したら弱火にし、タレが半分くらいになるまで約10分煮ます。",
+      "ごはんを丼に盛り、煮た牛肉と玉ねぎをのせます。",
+      "お好みで青ねぎを散らして完成です。"
+    ],
+    "reason": "温かいごはんと甘辛いタレが寒い10°Cの天気に合い、手軽に作れるのでおすすめです。",
+    "recommendationReason": "温かいごはんと甘辛いタレが寒い10°Cの天気に合い、手軽に作れるのでおすすめです。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-10T01:20:04.311Z"
+  },
+  {
+    "id": "discovered-20261210-e3819fe381be",
+    "name": "たまご焼き",
+    "nameJa": "たまご焼き",
+    "description": "ふわふわの卵焼きは、朝から元気にスタートできる定番の和朝食です。甘味と塩味が絶妙に混ざり、食べやすい食感が特徴です。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 15,
+    "calories": 200,
+    "budget": 500,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g4f2bd4811b7e1b06dfa74d7701047c44941303dcdb9675e685464689fe48231e378b4ba912fc7bdcdc9d2ed957194880b4c1234bc5ae332fb0b2550753c8b9f5_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g4f2bd4811b7e1b06dfa74d7701047c44941303dcdb9675e685464689fe48231e378b4ba912fc7bdcdc9d2ed957194880b4c1234bc5ae332fb0b2550753c8b9f5_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/breakfast-fried-eggs-meal-egg-food-848313/",
+      "author": "JillWellington",
+      "tags": "breakfast, fried eggs, meal, egg, food, plate, healthy, toast, delicious, fresh, protein, morning, breakfast, breakfast, breakfast, breakfast, breakfast, food, toast, protein, protein, protein, mornin",
+      "imageId": 848313,
+      "searchKeyword": "Japanese egg breakfast food plate",
+      "matchedTags": [
+        "breakfast",
+        "plate"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "卵",
+        "amount": "4個"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "1. ボウルに卵を割り入れ、砂糖、みりん、醤油、塩を加えてよく混ぜる。",
+      "2. フライパンにサラダ油を熱し、卵液を薄く広げる。",
+      "3. 卵が半熟になったら、フライパンの端から巻き始め、巻き終わったらまた薄く広げる。",
+      "4. 同じ手順で卵液を追加し、好みの厚さになるまで繰り返す。",
+      "5. 完成したら、適当な大きさに切り、熱々のままご飯に乗せて召し上がれ。"
+    ],
+    "reason": "シンプルな材料で手軽に作れ、寒い朝に体を温める温かい一品です。忙しい学生やサラリーマンにもおすすめです。",
+    "recommendationReason": "シンプルな材料で手軽に作れ、寒い朝に体を温める温かい一品です。忙しい学生やサラリーマンにもおすすめです。",
+    "recommendationSource": "groq",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "groq AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-12-10T01:20:03.498Z"
+  },
+  {
+    "id": "discovered-20261130-e8b19ae381ae",
+    "name": "豚の生姜焼き",
+    "nameJa": "豚の生姜焼き",
+    "description": "日本の定食の定番である豚の生姜焼きです。すりおろし生姜と醤油ベースの甘辛いタレが豚肉によく絡み、ご飯が進む一品です。14度の肌寒い晩秋の日に、温かくてスタミナのつく夕食としてぴったりです。",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 20,
+    "calories": 450,
+    "budget": 650,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/g2070d772dd5f9e5cc75abae5454d144588c69b604a66185a9f4432af5097bb48812d24dfbe7d8b8be3c6fdb92e46b3ee_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/g2070d772dd5f9e5cc75abae5454d144588c69b604a66185a9f4432af5097bb48812d24dfbe7d8b8be3c6fdb92e46b3ee_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/plate-lunch-pork-ginger-fried-eggs-84515/",
+      "author": "PublicDomainPictures",
+      "tags": "plate lunch, pork, ginger, fried eggs, dish, food, lunch, lunch, lunch, lunch, lunch, lunch",
+      "imageId": 84515,
+      "searchKeyword": "Japanese pork ginger shogayaki meal",
+      "matchedTags": [
+        "pork",
+        "ginger"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "豚ロース薄切り肉",
+        "amount": "200g"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/2個"
+      },
+      {
+        "name": "キャベツの千切り",
+        "amount": "適量"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "酒",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "生姜（すりおろし）",
+        "amount": "小さじ1"
+      }
+    ],
+    "steps": [
+      "玉ねぎは薄切りにし、キャベツは千切りにしてお皿に盛り付けておきます。",
+      "小さなボウルに、醤油、みりん、酒、すりおろし生姜を混ぜ合わせてタレを作ります。",
+      "フライパンにサラダ油を熱し、中火で豚肉を炒めます。",
+      "豚肉の色が変わってきたら、玉ねぎを加えてしんなりするまで炒めます。",
+      "合わせたタレを回し入れ、全体にしっかり絡めながら汁気が少なくなるまで炒め合わせます。",
+      "キャベツを敷いたお皿に盛り付けて完成です。"
+    ],
+    "reason": "日本のスーパーで手に入りやすい豚肉と調味料だけで作れるため、留学生でも手軽に挑戦できます。短時間で簡単に調理でき、失敗しにくいのも魅力です。",
+    "recommendationReason": "日本のスーパーで手に入りやすい豚肉と調味料だけで作れるため、留学生でも手軽に挑戦できます。短時間で簡単に調理でき、失敗しにくいのも魅力です。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-30T07:32:21.782Z"
+  },
+  {
+    "id": "discovered-20261130-e9aeade381ae",
+    "name": "鮭の塩焼き定食",
+    "nameJa": "鮭の塩焼き定食",
+    "description": "日本の朝食の定番である、香ばしく焼いた塩鮭にご飯、味噌汁、小鉢を合わせた栄養バランス抜群の伝統的な朝ごはんセットです。",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 20,
+    "calories": 450,
+    "budget": 450,
+    "difficulty": "簡単",
+    "image": "https://pixabay.com/get/gb2e4c75c03ffdb4bf29fcda4a5fed0be10ca945ea5952ec3e0722f8420077c59a61840256c289644eb14cf54d47d2b9e98dc3718f9d60c1e83005ba3be81179c_1280.jpg",
+    "imageMetadata": {
+      "url": "https://pixabay.com/get/gb2e4c75c03ffdb4bf29fcda4a5fed0be10ca945ea5952ec3e0722f8420077c59a61840256c289644eb14cf54d47d2b9e98dc3718f9d60c1e83005ba3be81179c_1280.jpg",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/food-salmon-teriyaki-fish-eat-712665/",
+      "author": "Wow_Pho",
+      "tags": "food, salmon, teriyaki, fish, eat, dish, restaurant, nature, meal, healthy, healthy meal, savory, food photography",
+      "imageId": 712665,
+      "searchKeyword": "grilled salmon Japanese set meal",
+      "matchedTags": [
+        "salmon"
+      ]
+    },
+    "imageGenerationError": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "甘塩鮭の切り身",
+        "amount": "1切れ"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1膳"
+      },
+      {
+        "name": "豆腐",
+        "amount": "1/4丁"
+      },
+      {
+        "name": "わかめ（乾燥）",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "味噌",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "水",
+        "amount": "200ml"
+      },
+      {
+        "name": "納豆",
+        "amount": "1パック"
+      }
+    ],
+    "steps": [
+      "魚焼きグリルまたはフライパンにアルミホイルを敷き、甘塩鮭の切り身を皮目を下にして並べます。",
+      "中火で約5〜7分間、表面に美味しそうな焼き色がつき、中まで火が通るまで焼きます。",
+      "小鍋に水200mlを入れて火にかけ、沸騰したらサイコロ状に切った豆腐と戻したわかめを加えます。",
+      "一度火を止め、味噌を溶かし入れてから再び弱火で温め（沸騰させない）、味噌汁を作ります。",
+      "茶碗にご飯をよそい、焼けた鮭、温かい味噌汁、付属のたれを混ぜた納豆を並べて完成です。"
+    ],
+    "reason": "14.2度の爽やかな秋晴れの朝に、温かいご飯と味噌汁、そしてふっくらとした焼き鮭が体に優しく染みわたります。日本のスーパーで手軽に揃う食材で簡単に作れるため、留学生の自炊にも最適です。",
+    "recommendationReason": "14.2度の爽やかな秋晴れの朝に、温かいご飯と味噌汁、そしてふっくらとした焼き鮭が体に優しく染みわたります。日本のスーパーで手軽に揃う食材で簡単に作れるため、留学生の自炊にも最適です。",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-30T07:32:15.054Z"
+  },
+  {
+    "id": "discovered-20261130-42757461206e",
+    "name": "Buta no Shogayaki (Pork Ginger Stir-Fry)",
+    "nameJa": "豚の生姜焼き",
+    "description": "Thinly sliced pork belly or loin pan-fried with a savory, sweet ginger-soy sauce glaze, served with shredded cabbage and steamed rice.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 20,
+    "calories": 550,
+    "budget": 850,
+    "difficulty": "Easy",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": "Gemini image generation is unavailable: this API key has 0 image requests on its current free-tier quota. Enable image-generation billing/quota in Google AI Studio, or configure a different image provider/API key.",
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Thinly sliced pork loin or belly",
+        "amount": "200g"
+      },
+      {
+        "name": "Fresh ginger, grated",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Mirin",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Sake",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Vegetable oil",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Cabbage, finely shredded",
+        "amount": "2 cups"
+      }
+    ],
+    "steps": [
+      "In a small bowl, mix together the grated ginger, soy sauce, mirin, sake, and sugar to create the sauce.",
+      "Heat the vegetable oil in a skillet over medium heat.",
+      "Add the sliced pork and cook until the meat changes color and is mostly cooked through.",
+      "Pour the ginger sauce mixture over the pork in the skillet.",
+      "Simmer the pork in the sauce for 1-2 minutes until the sauce thickens and coats the meat nicely.",
+      "Serve hot alongside a generous mound of freshly shredded cabbage and a bowl of plain white rice."
+    ],
+    "reason": "On a crisp, clear autumn day with a cool temperature of 14.3°C, the warming and aromatic qualities of fresh ginger in this classic Japanese lunch dish are deeply comforting and energizing.",
+    "recommendationReason": "On a crisp, clear autumn day with a cool temperature of 14.3°C, the warming and aromatic qualities of fresh ginger in this classic Japanese lunch dish are deeply comforting and energizing.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-30T04:56:41.286Z"
+  },
+  {
+    "id": "discovered-20261130-53756b697961",
+    "name": "Sukiyaki",
+    "nameJa": "すき焼き",
+    "description": "A classic Japanese hot pot dish featuring thinly sliced beef, tofu, mushrooms, and vegetables simmered in a sweet and savory soy sauce broth, traditionally dipped in raw beaten egg.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 30,
+    "calories": 650,
+    "budget": 2500,
+    "difficulty": "Easy",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": "Gemini image generation is unavailable: this API key has 0 image requests on its current free-tier quota. Enable image-generation billing/quota in Google AI Studio, or configure a different image provider/API key.",
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Beef slices (chuck or ribeye, thinly sliced)",
+        "amount": "300g"
+      },
+      {
+        "name": "Napa cabbage",
+        "amount": "1/4 head"
+      },
+      {
+        "name": "Tokyo leek (negi)",
+        "amount": "1 stalk"
+      },
+      {
+        "name": "Firm tofu",
+        "amount": "1 block"
+      },
+      {
+        "name": "Shiitake mushrooms",
+        "amount": "4 mushrooms"
+      },
+      {
+        "name": "Shirataki noodles",
+        "amount": "1 bag"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": "100ml"
+      },
+      {
+        "name": "Mirin",
+        "amount": "100ml"
+      },
+      {
+        "name": "Sake",
+        "amount": "100ml"
+      },
+      {
+        "name": "Sugar",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Eggs",
+        "amount": "2"
+      }
+    ],
+    "steps": [
+      "Prepare the vegetables by cutting the napa cabbage into bite-sized pieces, slicing the negi diagonally, halving the shiitake mushrooms, and draining the shirataki noodles.",
+      "In a small bowl, mix the soy sauce, mirin, and sake together to make the sukiyaki sauce (warishita).",
+      "Heat a donabe (clay pot) or a wide skillet over medium heat and lightly grease it with a piece of beef fat or vegetable oil.",
+      "Sear a few slices of beef in the pan until they just begin to change color.",
+      "Add the sugar and a splash of the warishita sauce directly over the meat, letting it caramelize briefly.",
+      "Add the napa cabbage, negi, tofu, shiitake mushrooms, and shirataki noodles around the beef.",
+      "Pour in the remaining warishita sauce, cover with a lid, and simmer for about 10-15 minutes until the vegetables are tender.",
+      "Crack a raw egg into a small individual bowl and beat it lightly.",
+      "Transfer cooked ingredients from the pot into the beaten egg and enjoy."
+    ],
+    "reason": "With a crisp clear evening and a cool temperature of 14.3°C on November 30, a warm and comforting sukiyaki hot pot is the ultimate choice for a satisfying student dinner.",
+    "recommendationReason": "With a crisp clear evening and a cool temperature of 14.3°C on November 30, a warm and comforting sukiyaki hot pot is the ultimate choice for a satisfying student dinner.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-30T04:56:45.331Z"
+  },
+  {
+    "id": "discovered-20261130-546f6e6b6174",
+    "name": "Tonkatsu Set",
+    "nameJa": "とんかつ定食",
+    "description": "A classic Japanese comfort food featuring a thick, deep-fried pork cutlet with a crispy panko crust, served alongside shredded cabbage, hot rice, and miso soup.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 30,
+    "calories": 750,
+    "budget": 980,
+    "difficulty": "Medium",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": "Gemini image generation is unavailable: this API key has 0 image requests on its current free-tier quota. Enable image-generation billing/quota in Google AI Studio, or configure a different image provider/API key.",
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "1 piece",
+        "amount": ""
+      },
+      {
+        "name": "A pinch",
+        "amount": ""
+      },
+      {
+        "name": "2 tbsp",
+        "amount": ""
+      },
+      {
+        "name": "1 large",
+        "amount": ""
+      },
+      {
+        "name": "1 cup",
+        "amount": ""
+      },
+      {
+        "name": "As needed",
+        "amount": ""
+      },
+      {
+        "name": "2 leaves (shredded)",
+        "amount": ""
+      },
+      {
+        "name": "1 bowl",
+        "amount": ""
+      },
+      {
+        "name": "1 bowl",
+        "amount": ""
+      }
+    ],
+    "steps": [
+      "Lightly pound the pork loin and make small cuts along the fat edge to prevent curling during frying.",
+      "Season both sides of the pork cutlet with salt and pepper.",
+      "Coat the pork thoroughly in flour, shaking off the excess.",
+      "Dip the pork into the beaten egg, then press firmly into the panko to ensure an even, thick coating.",
+      "Heat vegetable oil to 170°C and deep-fry the cutlet for about 4 to 5 minutes until golden brown and cooked through.",
+      "Remove the cutlet, let it rest on a wire rack for a minute, then slice into strips.",
+      "Serve immediately alongside shredded cabbage, hot rice, and miso soup."
+    ],
+    "reason": "On a crisp, clear autumn day of 14.2°C, a warm and hearty tonkatsu set provides the ultimate satisfying lunch to boost energy levels without exceeding the budget.",
+    "recommendationReason": "On a crisp, clear autumn day of 14.2°C, a warm and hearty tonkatsu set provides the ultimate satisfying lunch to boost energy levels without exceeding the budget.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-30T04:40:23.551Z"
+  },
+  {
+    "id": "discovered-20261130-53616c6d6f6e",
+    "name": "Salmon Shioyaki Breakfast Set",
+    "nameJa": "鮭の塩焼き朝食セット",
+    "description": "A traditional Japanese breakfast featuring salted grilled salmon, fluffy steamed rice, warm miso soup, and pickled vegetables.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 20,
+    "calories": 450,
+    "budget": 650,
+    "difficulty": "Easy",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": "Gemini image generation is unavailable: this API key has 0 image requests on its current free-tier quota. Enable image-generation billing/quota in Google AI Studio, or configure a different image provider/API key.",
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Salted salmon fillet (Sake no Shioyaki)",
+        "amount": "1 fillet"
+      },
+      {
+        "name": "Japanese white rice (cooked)",
+        "amount": "1 bowl"
+      },
+      {
+        "name": "Dashi stock",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Miso paste",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Tofu",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wakame seaweed (dried)",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Japanese pickles (Tsukemono)",
+        "amount": "20 g"
+      }
+    ],
+    "steps": [
+      "Preheat the grill or toaster oven and cook the salted salmon fillet until skin is crispy and the flesh is flaky and cooked through, about 8-10 minutes.",
+      "While the salmon is cooking, heat the dashi stock in a small pot.",
+      "Add cubed tofu and rehydrated wakame seaweed to the dashi and bring to a gentle simmer.",
+      "Turn off the heat, dissolve the miso paste into the soup, and stir well without letting it boil.",
+      "Serve the hot grilled salmon alongside a bowl of freshly steamed rice, the warm bowl of miso soup, and a side of Japanese pickles."
+    ],
+    "reason": "On a crisp, clear late autumn morning at 14.3 C, a warm and balanced traditional Japanese breakfast provides comforting nourishment and energy to start the day.",
+    "recommendationReason": "On a crisp, clear late autumn morning at 14.3 C, a warm and balanced traditional Japanese breakfast provides comforting nourishment and energy to start the day.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-30T04:56:38.052Z"
+  },
+  {
+    "id": "discovered-20261127-4d69736f204e",
+    "name": "Miso Nikomi Udon",
+    "nameJa": "味噌煮込みうどん",
+    "description": "A hearty regional noodle dish from Aichi prefecture, featuring thick udon noodles simmered directly in a rich, earthy hatcho miso broth with chicken, mushrooms, and a raw egg.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 30,
+    "calories": 650,
+    "budget": 1200,
+    "difficulty": "Easy",
+    "image": "",
+    "imageMetadata": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Udon noodles (frozen or thick dried)",
+        "amount": "2 portions"
+      },
+      {
+        "name": "Chicken thigh, bite-sized",
+        "amount": "150g"
+      },
+      {
+        "name": "Shiitake mushrooms, sliced",
+        "amount": "2 pieces"
+      },
+      {
+        "name": "Leek or Negi, sliced diagonally",
+        "amount": "1 stalk"
+      },
+      {
+        "name": "Aburaage (fried tofu pouch), sliced",
+        "amount": "1 piece"
+      },
+      {
+        "name": "Eggs",
+        "amount": "2"
+      },
+      {
+        "name": "Hatcho miso (or dark red miso)",
+        "amount": "4 tablespoons"
+      },
+      {
+        "name": "Mirin",
+        "amount": "1 tablespoon"
+      },
+      {
+        "name": "Dashi stock",
+        "amount": "800 ml"
+      }
+    ],
+    "steps": [
+      "Prepare the dashi stock in a Donabe (clay pot) or standard pot and bring to a boil.",
+      "Add the chicken, aburaage, and shiitake mushrooms, simmering for about 5 minutes until cooked through.",
+      "Dissolve the hatcho miso and mirin into the simmering broth.",
+      "Add the thick udon noodles directly into the pot without pre-boiling them, ensuring they absorb the rich flavor.",
+      "Add the sliced Negi and crack the eggs gently on top of the noodles.",
+      "Cover with a lid and simmer on medium heat for another 5 minutes until the noodles are tender and the egg whites are just set."
+    ],
+    "reason": "With a crisp autumn evening temperature of 12.7 degrees Celsius under clear skies, a piping hot bowl of simmered miso udon provides the ultimate cozy comfort food.",
+    "recommendationReason": "With a crisp autumn evening temperature of 12.7 degrees Celsius under clear skies, a piping hot bowl of simmered miso udon provides the ultimate cozy comfort food.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-27T01:33:15.597Z"
+  },
+  {
+    "id": "discovered-20261127-42757461206e",
+    "name": "Buta no Shogayaki (Pork Ginger)",
+    "nameJa": "豚の生姜焼き",
+    "description": "Thinly sliced pork loin pan-fried with a savory ginger, soy sauce, and mirin glaze, served with shredded cabbage and rice.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 20,
+    "calories": 550,
+    "budget": 850,
+    "difficulty": "Easy",
+    "image": "",
+    "imageMetadata": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Thinly sliced pork loin or belly",
+        "amount": "200g"
+      },
+      {
+        "name": "Fresh ginger",
+        "amount": "1 tablespoon grated"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": "2 tablespoons"
+      },
+      {
+        "name": "Mirin",
+        "amount": "2 tablespoons"
+      },
+      {
+        "name": "Sake",
+        "amount": "1 tablespoon"
+      },
+      {
+        "name": "Vegetable oil",
+        "amount": "1 teaspoon"
+      },
+      {
+        "name": "Cabbage",
+        "amount": "1/8 head, finely shredded"
+      }
+    ],
+    "steps": [
+      "In a small bowl, combine the grated ginger, soy sauce, mirin, and sake to make the sauce.",
+      "Heat vegetable oil in a skillet over medium heat.",
+      "Add the sliced pork to the skillet and cook until it starts to change color.",
+      "Pour the sauce mixture over the pork and toss quickly to coat every slice evenly.",
+      "Simmer for 1-2 minutes until the sauce reduces slightly and glazes the meat.",
+      "Serve hot alongside a mound of shredded cabbage."
+    ],
+    "reason": "On a crisp, clear autumn day with a cool temperature of 12.7 C, a warm and aromatic pork ginger stir-fry provides a satisfying and energizing lunch that pairs perfectly with freshly cooked rice.",
+    "recommendationReason": "On a crisp, clear autumn day with a cool temperature of 12.7 C, a warm and aromatic pork ginger stir-fry provides a satisfying and energizing lunch that pairs perfectly with freshly cooked rice.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-27T01:33:11.655Z"
+  },
+  {
+    "id": "discovered-20261127-53756b697961",
+    "name": "Sukiyaki",
+    "nameJa": "すき焼き",
+    "description": "A classic Japanese hot pot dish featuring thinly sliced beef, tofu, mushrooms, and vegetables simmered in a sweet and savory soy sauce broth, typically dipped in raw beaten egg before eating.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 30,
+    "calories": 650,
+    "budget": 2500,
+    "difficulty": "Easy",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": "Gemini image generation is unavailable: this API key has 0 image requests on its current free-tier quota. Enable image-generation billing/quota in Google AI Studio, or configure a different image provider/API key.",
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Beef (thinly sliced for sukiyaki)",
+        "amount": "300g"
+      },
+      {
+        "name": "Napa cabbage",
+        "amount": "1/4 head"
+      },
+      {
+        "name": "Tokyo negi (long green onion)",
+        "amount": "2 stalks"
+      },
+      {
+        "name": "Shiitake mushrooms",
+        "amount": "4 mushrooms"
+      },
+      {
+        "name": "Firm tofu",
+        "amount": "1 block"
+      },
+      {
+        "name": "Shirataki noodles",
+        "amount": "1 bag"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": "100ml"
+      },
+      {
+        "name": "Mirin",
+        "amount": "100ml"
+      },
+      {
+        "name": "Sake",
+        "amount": "100ml"
+      },
+      {
+        "name": "Sugar",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Eggs",
+        "amount": "2"
+      }
+    ],
+    "steps": [
+      "Prepare all the ingredients by cutting the napa cabbage into bite-sized pieces, slicing the negi diagonally, halving the shiitake mushrooms, and draining the shirataki noodles.",
+      "In a small bowl, mix the soy sauce, mirin, and sake together to make the warishita sauce.",
+      "Heat a sukiyaki pot (or a large skillet) over medium heat and lightly grease it with beef fat or vegetable oil.",
+      "Sear a few slices of the beef in the pan until lightly browned.",
+      "Add the sugar and a splash of the warishita sauce directly over the beef, let it bubble, and enjoy the first taste of cooked beef.",
+      "Add the vegetables, tofu, and shirataki noodles into the pan, pouring the remaining warishita sauce over them.",
+      "Simmer everything together for about 10-15 minutes until the vegetables are tender.",
+      "Crack the raw eggs into individual small bowls and beat them to use as a dipping sauce for the cooked ingredients."
+    ],
+    "reason": "With a crisp, clear autumn evening at 13.5°C, a warm and comforting pot of sukiyakis is the ultimate choice for a cozy dinner. It fits well within a student budget if you choose standard cuts of beef and enjoy sharing around the table.",
+    "recommendationReason": "With a crisp, clear autumn evening at 13.5°C, a warm and comforting pot of sukiyakis is the ultimate choice for a cozy dinner. It fits well within a student budget if you choose standard cuts of beef and enjoy sharing around the table.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-27T02:14:08.277Z"
+  },
+  {
+    "id": "discovered-20261127-546f6e6b6174",
+    "name": "Tonkatsu Set",
+    "nameJa": "とんかつ定食",
+    "description": "A classic Japanese comfort food featuring a thick, deep-fried pork cutlet with a crispy panko crust, served with shredded cabbage, steaming white rice, and miso soup.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 35,
+    "calories": 750,
+    "budget": 950,
+    "difficulty": "Medium",
+    "image": "",
+    "imageMetadata": null,
+    "imageGenerationError": "Gemini image generation is unavailable: this API key has 0 image requests on its current free-tier quota. Enable image-generation billing/quota in Google AI Studio, or configure a different image provider/API key.",
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Pork loin or fillet",
+        "amount": "150g"
+      },
+      {
+        "name": "All-purpose flour",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Egg",
+        "amount": "1 large"
+      },
+      {
+        "name": "Panko (Japanese breadcrumbs)",
+        "amount": "1 cup"
+      },
+      {
+        "name": "Cabbage",
+        "amount": "2 leaves"
+      },
+      {
+        "name": "Vegetable oil for frying",
+        "amount": "as needed"
+      },
+      {
+        "name": "Cooked white rice",
+        "amount": "1 bowl"
+      },
+      {
+        "name": "Tonkatsu sauce",
+        "amount": "2 tbsp"
+      }
+    ],
+    "steps": [
+      "Lightly pound the pork loin and make small incisions along the connective tissue to prevent curling during frying.",
+      "Season both sides of the pork lightly with salt and pepper.",
+      "Dredge the pork in flour, shaking off any excess, then dip it into the beaten egg, and finally coat it thoroughly with panko.",
+      "Heat vegetable oil to 170°C in a deep pan.",
+      "Carefully place the cutlet into the hot oil and fry for about 4 to 5 minutes until golden brown and cooked through, flipping halfway.",
+      "Remove the cutlet and let it rest on a wire rack for a couple of minutes to drain excess oil, then slice into strips.",
+      "Serve hot with finely shredded cabbage, a bowl of rice, and tonkatsu sauce on the side."
+    ],
+    "reason": "With a crisp 13.5 C autumn day, a hot, freshly fried tonkatsu set provides a satisfying and hearty lunch that fits comfortably within your budget.",
+    "recommendationReason": "With a crisp 13.5 C autumn day, a hot, freshly fried tonkatsu set provides a satisfying and hearty lunch that fits comfortably within your budget.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-27T02:14:04.579Z"
+  },
+  {
+    "id": "discovered-20261127-53616c6d6f6e",
+    "name": "Salmon Shioyaki Breakfast Set",
+    "nameJa": "鮭の塩焼き定食",
+    "description": "A classic Japanese traditional breakfast featuring perfectly salted and grilled salmon, served with steaming white rice, miso soup, pickled vegetables, and Japanese rolled omelet.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 25,
+    "calories": 520,
+    "budget": 750,
+    "difficulty": "Easy",
+    "image": "",
+    "imageMetadata": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "1 piece",
+        "amount": ""
+      },
+      {
+        "name": "1/2 tsp",
+        "amount": ""
+      },
+      {
+        "name": "1 bowl",
+        "amount": ""
+      },
+      {
+        "name": "1.5 tbsp",
+        "amount": ""
+      },
+      {
+        "name": "1 cup",
+        "amount": ""
+      },
+      {
+        "name": "50g",
+        "amount": ""
+      },
+      {
+        "name": "1 tsp",
+        "amount": ""
+      },
+      {
+        "name": "1",
+        "amount": ""
+      }
+    ],
+    "steps": [
+      "Lightly salt the salmon fillet and let it rest for 10 minutes to draw out excess moisture, then pat dry with a paper towel.",
+      "Preheat the grill or toaster oven and cook the salmon for 8-10 minutes until the skin is crisp and the flesh is flaky and cooked through.",
+      "In a small pot, heat the dashi stock, dissolve the miso paste, and add the tofu and wakame seaweed to make the miso soup.",
+      "In a small frying pan, whisk the egg and cook a quick dashimaki tamago (rolled omelet), then slice into portions.",
+      "Serve the grilled salmon hot alongside a bowl of freshly cooked white rice, the warm miso soup, and the rolled omelet."
+    ],
+    "reason": "On a crisp, clear autumn morning at 12.7 degrees, a warm and balanced traditional Japanese breakfast provides sustained energy for a productive day. The savory grilled salmon pairs wonderfully with freshly cooked rice and hot miso soup.",
+    "recommendationReason": "On a crisp, clear autumn morning at 12.7 degrees, a warm and balanced traditional Japanese breakfast provides sustained energy for a productive day. The savory grilled salmon pairs wonderfully with freshly cooked rice and hot miso soup.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-27T01:33:08.738Z"
+  },
+  {
+    "id": "discovered-20261123-546f6e6b6174",
+    "name": "Tonkatsu Set",
+    "nameJa": "とんかつ定食",
+    "description": "A classic Japanese comfort food featuring a thick, deep-fried pork cutlet served with shredded cabbage, hot rice, and tonkatsu sauce.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 30,
+    "calories": 850,
+    "budget": 1200,
+    "difficulty": "Medium",
+    "image": "",
+    "imageMetadata": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Pork loin cutlet",
+        "amount": "1 piece (approx. 150g)"
+      },
+      {
+        "name": "Salt and pepper",
+        "amount": "A pinch"
+      },
+      {
+        "name": "All-purpose flour",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Egg",
+        "amount": "1 large"
+      },
+      {
+        "name": "Panko (Japanese breadcrumbs)",
+        "amount": "1 cup"
+      },
+      {
+        "name": "Vegetable oil for frying",
+        "amount": "As needed"
+      },
+      {
+        "name": "Cabbage",
+        "amount": "2 leaves (shredded)"
+      },
+      {
+        "name": "Cooked white rice",
+        "amount": "1 bowl"
+      },
+      {
+        "name": "Tonkatsu sauce",
+        "amount": "2 tbsp"
+      }
+    ],
+    "steps": [
+      "Lightly pound the pork loin and trim any excess fat. Make a few small slits in the connective tissue to prevent curling.",
+      "Season both sides of the pork cutlet with a pinch of salt and pepper.",
+      "Coat the pork thoroughly in flour, shaking off any excess.",
+      "Dip the floured pork into the beaten egg, ensuring it is fully covered.",
+      "Press the pork firmly into the panko breadcrumbs so an even, thick crust adheres to all sides.",
+      "Heat vegetable oil to 170°C in a deep skillet or pot.",
+      "Carefully place the cutlet into the hot oil and fry for about 4 to 5 minutes until golden brown and cooked through, turning once halfway.",
+      "Remove the cutlet from the oil and let it rest on a wire rack for 2-3 minutes to drain excess oil and set the juices.",
+      "Slice the tonkatsu into bite-sized strips.",
+      "Serve hot alongside shredded cabbage, a bowl of steamed rice, and tonkatsu sauce."
+    ],
+    "reason": "On a crisp, clear late-November day with a temperature of 12.4°C, a hot and crispy freshly fried tonkatsu provides the ultimate warmth and satisfaction. It is hearty, delicious, and fits well within the budget.",
+    "recommendationReason": "On a crisp, clear late-November day with a temperature of 12.4°C, a hot and crispy freshly fried tonkatsu provides the ultimate warmth and satisfaction. It is hearty, delicious, and fits well within the budget.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-23T04:33:14.184Z"
+  },
+  {
+    "id": "discovered-20261119-42757461206e",
+    "name": "Buta no Shogayaki (Pork Ginger Stir-Fry)",
+    "nameJa": "豚の生姜焼き",
+    "description": "A classic Japanese diner-style dish featuring thinly sliced pork and onions cooked in a savory, sweet ginger-soy sauce glaze.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 20,
+    "calories": 450,
+    "budget": 700,
+    "difficulty": "Easy",
+    "image": "",
+    "imageMetadata": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Thinly sliced pork loin or belly",
+        "amount": "200g"
+      },
+      {
+        "name": "Onion",
+        "amount": "1/2 medium"
+      },
+      {
+        "name": "Fresh ginger",
+        "amount": "1 tablespoon grated"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": "2 tablespoons"
+      },
+      {
+        "name": "Mirin",
+        "amount": "2 tablespoons"
+      },
+      {
+        "name": "Sake",
+        "amount": "1 tablespoon"
+      },
+      {
+        "name": "Vegetable oil",
+        "amount": "1 tablespoon"
+      },
+      {
+        "name": "Shredded cabbage",
+        "amount": "1 cup for serving"
+      }
+    ],
+    "steps": [
+      "In a small bowl, combine the grated ginger, soy sauce, mirin, and sake to make the sauce.",
+      "Slice the onion thinly and cut the pork into bite-sized pieces.",
+      "Heat vegetable oil in a frying pan over medium heat and sauté the onions until translucent.",
+      "Add the pork slices to the pan and cook until they change color.",
+      "Pour the sauce mixture over the pork and onions, simmering until the liquid reduces and coats the meat evenly.",
+      "Serve hot alongside a generous mound of shredded cabbage."
+    ],
+    "reason": "At 13.1 C under clear autumn skies, this warm, aromatic, and savory pork dish provides a comforting midday boost that pairs perfectly with freshly cooked white rice.",
+    "recommendationReason": "At 13.1 C under clear autumn skies, this warm, aromatic, and savory pork dish provides a comforting midday boost that pairs perfectly with freshly cooked white rice.",
+    "recommendationSource": "gemini",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "Gemini AI (generated recipe; not externally verified)",
+    "recipeVerified": false,
+    "recipeNote": "Recipe and nutrition are AI-generated estimates. Please verify ingredient quantities and cooking safety.",
+    "discoveredAt": "2026-11-19T04:16:26.111Z"
+  },
+  {
+    "id": "discovered-20261118-42757461206e",
+    "name": "Buta no Shogayaki",
+    "nameJa": "豚の生姜焼き",
+    "description": "Slices of tender pork loin or belly pan-fried with a fragrant ginger, soy sauce, and mirin glaze, served with a pile of crisp shredded cabbage.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 15,
+    "calories": 520,
+    "budget": 650,
+    "difficulty": "Easy",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Buta_Shogayaki_%28552572937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageMetadata": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Buta_Shogayaki_%28552572937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Buta_Shogayaki_%28552572937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Buta Shogayaki (552572937).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buta_Shogayaki_(552572937).jpg",
+      "author": "David Pursehouse from Kawasaki, Japan",
+      "license": "CC BY 2.0",
+      "attribution": "true",
+      "source": "Wikimedia Commons"
+    },
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Pork loin slices (thin cut)",
+        "amount": "200g"
+      },
+      {
+        "name": "Fresh ginger (grated)",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Mirin",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Sake",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Vegetable oil",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Cabbage (shredded)",
+        "amount": "100g"
+      }
+    ],
+    "steps": [
+      "In a small bowl, combine the grated ginger, soy sauce, mirin, sake, and sugar to make the sauce.",
+      "Heat vegetable oil in a skillet over medium heat.",
+      "Add the pork slices and cook until they start to change color.",
+      "Pour the sauce mixture over the pork and toss continuously until the pork is fully cooked and the sauce reduces to a glossy glaze.",
+      "Serve hot alongside a generous mound of shredded cabbage."
+    ],
+    "reason": "On a cool, cloudy November evening (16.9 C), the warming aroma of fresh ginger and savory soy sauce in Buta no Shogayaki is comforting, quick to cook, and very budget-friendly for students.",
+    "recommendationReason": "On a cool, cloudy November evening (16.9 C), the warming aroma of fresh ginger and savory soy sauce in Buta no Shogayaki is comforting, quick to cook, and very budget-friendly for students.",
+    "recommendationSource": "internet-ai",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "AI suggestion (unverified)",
+    "recipeVerified": false,
+    "discoveredAt": "2026-11-18T11:13:50.514Z"
+  },
+  {
+    "id": "discovered-20261118-546f6e6b6174",
+    "name": "Tonkatsu",
+    "nameJa": "豚カツ",
+    "description": "A classic Japanese dish consisting of a breaded, deep-fried pork cutlet, served with shredded cabbage, a savory tonkatsu sauce, and steamed rice.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 30,
+    "calories": 650,
+    "budget": 1200,
+    "difficulty": "Medium",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tonkatsu_nagoya.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageMetadata": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tonkatsu_nagoya.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tonkatsu_nagoya.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Tonkatsu nagoya.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonkatsu_nagoya.JPG",
+      "author": "User:Kanesue",
+      "license": "Public domain",
+      "attribution": "false",
+      "source": "Wikimedia Commons"
+    },
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "egg",
+        "amount": "1 egg"
+      },
+      {
+        "name": "flour",
+        "amount": "1/4 cup flour"
+      },
+      {
+        "name": "tonkatsu sauce",
+        "amount": "Tonkatsu sauce, for serving"
+      },
+      {
+        "name": "panko bread crumbs",
+        "amount": "1/2 cup panko bread crumbs"
+      },
+      {
+        "name": "pepper",
+        "amount": "1/4 teaspoon pepper"
+      },
+      {
+        "name": "pork chops",
+        "amount": "4 pork chops"
+      },
+      {
+        "name": "salt",
+        "amount": "Salt to taste"
+      },
+      {
+        "name": "vegetable oil",
+        "amount": "vegetable oil, for frying"
+      }
+    ],
+    "steps": [
+      "Sprinkle the pork with salt and pepper; flour lightly.D ip the pork in beaten egg and roll in panko bread crumbs. Fry the cutlets in 320F oil for a few minutes; turn and fry a few more minutes.",
+      "Drain on a paper towel."
+    ],
+    "reason": "Tonkatsu is a satisfying and comforting Japanese favorite that fits well within the budget and uses accessible ingredients for a great dinner.",
+    "recommendationReason": "Tonkatsu is a satisfying and comforting Japanese favorite that fits well within the budget and uses accessible ingredients for a great dinner.",
+    "recommendationSource": "internet-ai",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [
+      {
+        "title": "Spoonacular",
+        "url": "http://www.foodista.com/recipe/7KJHTC5T/tonkatsu",
+        "type": "recipe-api"
+      }
+    ],
+    "recipeProvider": "Spoonacular",
+    "recipeVerified": true,
+    "discoveredAt": "2026-11-18T11:13:38.687Z"
+  },
+  {
+    "id": "discovered-20261117-42757461206e",
+    "name": "Buta no Shogayaki (Pork Ginger)",
+    "nameJa": "豚の生姜焼き",
+    "description": "Thinly sliced pork loin or belly sautéed in a sweet and savory ginger-soy sauce glaze, served alongside shredded raw cabbage and steamed rice. A classic Japanese diner staple that is fast, flavorful, and warming.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 20,
+    "calories": 550,
+    "budget": 850,
+    "difficulty": "Easy",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Buta_Shogayaki_%28552572937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageMetadata": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Buta_Shogayaki_%28552572937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Buta_Shogayaki_%28552572937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Buta Shogayaki (552572937).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buta_Shogayaki_(552572937).jpg",
+      "author": "David Pursehouse from Kawasaki, Japan",
+      "license": "CC BY 2.0",
+      "attribution": "true",
+      "source": "Wikimedia Commons"
+    },
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Thinly sliced pork loin or belly",
+        "amount": "200g"
+      },
+      {
+        "name": "Fresh ginger, grated",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Mirin",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Sake",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Vegetable oil",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Cabbage, shredded",
+        "amount": "1/2 cup"
+      },
+      {
+        "name": "Cooked Japanese rice",
+        "amount": "1 bowl"
+      }
+    ],
+    "steps": [
+      "In a small bowl, mix together the grated ginger, soy sauce, mirin, sake, and sugar to create the sauce.",
+      "Heat the vegetable oil in a frying pan over medium-high heat.",
+      "Add the sliced pork to the pan and cook until the meat changes color and is mostly cooked through.",
+      "Pour the sauce mixture over the pork in the pan.",
+      "Simmer for 1-2 minutes, stirring constantly, until the sauce thickens and coats the pork evenly.",
+      "Serve the pork hot alongside a mound of shredded cabbage and a bowl of steamed white rice."
+    ],
+    "reason": "With a crisp autumn temperature of around 11°C, the warming qualities of fresh ginger combined with savory pork make this an energizing and comforting lunch that is quick to prepare on a budget.",
+    "recommendationReason": "With a crisp autumn temperature of around 11°C, the warming qualities of fresh ginger combined with savory pork make this an energizing and comforting lunch that is quick to prepare on a budget.",
+    "recommendationSource": "internet-ai",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "AI suggestion (unverified)",
+    "recipeVerified": false,
+    "discoveredAt": "2026-11-17T03:01:55.141Z"
+  },
+  {
+    "id": "discovered-20261117-526963652042",
+    "name": "Rice Ball (Onigiri)",
+    "nameJa": "おにぎり",
+    "description": "A simple, comforting Japanese breakfast staple made by shaping seasoned rice into bite‑size balls and wrapping them in seaweed. Fillings can vary from salty umeboshi to savory salmon flakes, making it versatile for any taste.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 30,
+    "calories": null,
+    "budget": 2000,
+    "difficulty": "Easy",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Yaki-onigiri_and_umeboshi_by_Ms_President.jpg/1280px-Yaki-onigiri_and_umeboshi_by_Ms_President.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageMetadata": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Yaki-onigiri_and_umeboshi_by_Ms_President.jpg/1280px-Yaki-onigiri_and_umeboshi_by_Ms_President.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Yaki-onigiri_and_umeboshi_by_Ms_President.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Yaki-onigiri and umeboshi by Ms President.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yaki-onigiri_and_umeboshi_by_Ms_President.jpg",
+      "author": "Ms. President",
+      "license": "CC BY-SA 2.0",
+      "attribution": "true",
+      "source": "Wikimedia Commons"
+    },
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Japanese short‑grain rice",
+        "amount": "2 cups (cooked)"
+      },
+      {
+        "name": "Water",
+        "amount": "2 ½ cups"
+      },
+      {
+        "name": "Salt",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Nori sheets",
+        "amount": "2"
+      },
+      {
+        "name": "Umeboshi (pickled plum)",
+        "amount": "2"
+      },
+      {
+        "name": "Salmon flakes (optional)",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Soy sauce (for seasoning)",
+        "amount": "1 tsp"
+      }
+    ],
+    "steps": [
+      "Rinse the rice until the water runs clear, then cook it in a rice cooker with the measured water.",
+      "While the rice cooks, prepare fillings: mash umeboshi with a pinch of salt, or mix salmon flakes with a splash of soy sauce.",
+      "When the rice is hot, season it lightly with salt and a teaspoon of soy sauce, then fluff it with a rice paddle.",
+      "Wet your hands with a little water to prevent sticking, take a handful of rice, shape it into a triangle or ball, and place a small amount of filling in the center.",
+      "Wrap the formed rice ball with a strip of nori, sealing the edges.",
+      "Repeat until all rice and fillings are used. Serve warm or at room temperature."
+    ],
+    "reason": "Onigiri is quick to prepare, inexpensive (well under JPY 10,000), and perfect for a mild, cloudy morning. It’s a familiar dish that students can make at home with minimal equipment.",
+    "recommendationReason": "Onigiri is quick to prepare, inexpensive (well under JPY 10,000), and perfect for a mild, cloudy morning. It’s a familiar dish that students can make at home with minimal equipment.",
+    "recommendationSource": "internet-ai",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "AI suggestion (unverified)",
+    "recipeVerified": false,
+    "discoveredAt": "2026-11-17T00:59:35.163Z"
+  },
+  {
+    "id": "discovered-20261117-4d69736f2053",
+    "name": "Miso Soup with Rice and Grilled Fish",
+    "nameJa": "味噌汁とご飯と焼き魚",
+    "description": "A classic Japanese breakfast that combines comforting miso soup, fluffy steamed rice, and a simple grilled fish fillet. It offers a balanced mix of protein, carbs, and umami flavors, perfect for a clear, cool morning.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 20,
+    "calories": null,
+    "budget": 3000,
+    "difficulty": "easy",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Suggestions_regarding_the_cooking_of_food_%28IA_suggestionsregar54atki%29.pdf/page1-500px-Suggestions_regarding_the_cooking_of_food_%28IA_suggestionsregar54atki%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageMetadata": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Suggestions_regarding_the_cooking_of_food_%28IA_suggestionsregar54atki%29.pdf/page1-500px-Suggestions_regarding_the_cooking_of_food_%28IA_suggestionsregar54atki%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Suggestions_regarding_the_cooking_of_food_%28IA_suggestionsregar54atki%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Suggestions regarding the cooking of food (IA suggestionsregar54atki).pdf",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suggestions_regarding_the_cooking_of_food_(IA_suggestionsregar54atki).pdf",
+      "author": "Atkinson, Edward, 1827-1905 Richards, Ellen H. (Ellen Henrietta), 1842-1911 United States. Department of Agriculture",
+      "license": "Public domain",
+      "attribution": "false",
+      "source": "Wikimedia Commons"
+    },
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Japanese short-grain rice",
+        "amount": "2 cups (200g)"
+      },
+      {
+        "name": "Miso paste",
+        "amount": "2 tablespoons"
+      },
+      {
+        "name": "Dashi (Japanese soup stock)",
+        "amount": "500ml"
+      },
+      {
+        "name": "Firm tofu",
+        "amount": "100g, cubed"
+      },
+      {
+        "name": "Nori seaweed sheet",
+        "amount": "1 sheet, cut into thin strips"
+      },
+      {
+        "name": "Green onion",
+        "amount": "1 stalk, finely sliced"
+      },
+      {
+        "name": "Fish fillet (e.g., salmon or mackerel)",
+        "amount": "1 fillet (150g)"
+      }
+    ],
+    "steps": [
+      "Rinse the rice under cold water until the water runs clear, then cook it in a rice cooker or on the stovetop until fluffy.",
+      "In a small pot, heat the dashi over medium heat. Add the miso paste, stirring until fully dissolved. Add the tofu cubes and simmer for 2 minutes. Sprinkle with green onion and nori strips before serving.",
+      "Season the fish fillet with a pinch of salt and grill it on a preheated pan or grill until cooked through (about 3-4 minutes per side).",
+      "Serve the steaming miso soup in a bowl, place the freshly cooked rice in a separate bowl, and top the fish fillet on the rice. Enjoy hot."
+    ],
+    "reason": "It is a widely enjoyed, traditional Japanese breakfast that is easy to prepare at home, requires common ingredients, and fits comfortably within the budget. The dish is hearty yet light, making it ideal for a clear 10.8°C morning.",
+    "recommendationReason": "It is a widely enjoyed, traditional Japanese breakfast that is easy to prepare at home, requires common ingredients, and fits comfortably within the budget. The dish is hearty yet light, making it ideal for a clear 10.8°C morning.",
+    "recommendationSource": "internet-ai",
+    "aiProvider": "groq",
+    "aiModel": "openai/gpt-oss-20b",
+    "discoverySources": [],
+    "recipeProvider": "AI suggestion (unverified)",
+    "recipeVerified": false,
+    "discoveredAt": "2026-11-17T00:43:26.157Z"
+  },
+  {
+    "id": "discovered-20261116-53756b697961",
+    "name": "Sukiyaki",
+    "nameJa": "すき焼き",
+    "description": "A classic Japanese one-pot dish featuring thinly sliced beef, tofu, mushrooms, and vegetables simmered in a sweet and savory soy sauce broth, traditionally dipped in raw beaten egg before eating.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 35,
+    "calories": 650,
+    "budget": 3500,
+    "difficulty": "Easy",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sukiyaki_%288857416947%29.jpg/1280px-Sukiyaki_%288857416947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageMetadata": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sukiyaki_%288857416947%29.jpg/1280px-Sukiyaki_%288857416947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sukiyaki_%288857416947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Sukiyaki (8857416947).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukiyaki_(8857416947).jpg",
+      "author": "cyclonebill from Copenhagen, Denmark",
+      "license": "CC BY-SA 2.0",
+      "attribution": "true",
+      "source": "Wikimedia Commons"
+    },
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Beef ribeye or sirloin (thinly sliced)",
+        "amount": "300g"
+      },
+      {
+        "name": "Napa cabbage",
+        "amount": "1/4 head"
+      },
+      {
+        "name": "Tokyo negi (long green onion)",
+        "amount": "2 stalks"
+      },
+      {
+        "name": "Shiitake mushrooms",
+        "amount": "4 mushrooms"
+      },
+      {
+        "name": "Enoki mushrooms",
+        "amount": "1 pack"
+      },
+      {
+        "name": "Firm tofu",
+        "amount": "1 block"
+      },
+      {
+        "name": "Shirataki noodles",
+        "amount": "1 pack"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Mirin",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Sake",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Sugar",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Eggs",
+        "amount": "2"
+      }
+    ],
+    "steps": [
+      "Prepare all the vegetables, mushrooms, and tofu by cutting them into bite-sized pieces. Blanch the shirataki noodles in boiling water for 2 minutes and drain.",
+      "Mix the soy sauce, mirin, sake, and sugar in a small bowl to make the warishita sauce.",
+      "Heat a sukiyaki pot or large skillet over medium-high heat and lightly coat with beef fat or vegetable oil.",
+      "Sear a few slices of beef in the pan until browned slightly.",
+      "Pour in a portion of the warishita sauce and add the negi, napa cabbage, tofu, mushrooms, and shirataki noodles around the beef.",
+      "Simmer everything together for about 5 to 7 minutes until the vegetables are tender and the flavors meld.",
+      "Crack a fresh raw egg into a small individual bowl and beat lightly.",
+      "Dip the cooked beef and vegetables into the beaten egg and enjoy."
+    ],
+    "reason": "On a clear, brisk autumn evening at 11 degrees Celsius, a steaming hot pot of sukiyaki is the ultimate comforting dinner to warm you up.",
+    "recommendationReason": "On a clear, brisk autumn evening at 11 degrees Celsius, a steaming hot pot of sukiyaki is the ultimate comforting dinner to warm you up.",
+    "recommendationSource": "internet-ai",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "AI suggestion (unverified)",
+    "recipeVerified": false,
+    "discoveredAt": "2026-11-16T12:11:21.465Z"
+  },
+  {
+    "id": "discovered-20261116-546f6e6b6174",
+    "name": "Tonkatsu",
+    "nameJa": "とんかつ",
+    "description": "A classic Japanese comfort food consisting of a thick pork cutlet that is breaded with panko and deep-fried until golden and crispy, typically served with shredded cabbage and tonkatsu sauce.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 35,
+    "calories": 650,
+    "budget": 950,
+    "difficulty": "Medium",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tonkatsu_nagoya.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageMetadata": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tonkatsu_nagoya.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tonkatsu_nagoya.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Tonkatsu nagoya.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonkatsu_nagoya.JPG",
+      "author": "User:Kanesue",
+      "license": "Public domain",
+      "attribution": "false",
+      "source": "Wikimedia Commons"
+    },
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "egg",
+        "amount": "1 egg"
+      },
+      {
+        "name": "flour",
+        "amount": "1/4 cup flour"
+      },
+      {
+        "name": "tonkatsu sauce",
+        "amount": "Tonkatsu sauce, for serving"
+      },
+      {
+        "name": "panko bread crumbs",
+        "amount": "1/2 cup panko bread crumbs"
+      },
+      {
+        "name": "pepper",
+        "amount": "1/4 teaspoon pepper"
+      },
+      {
+        "name": "pork chops",
+        "amount": "4 pork chops"
+      },
+      {
+        "name": "salt",
+        "amount": "Salt to taste"
+      },
+      {
+        "name": "vegetable oil",
+        "amount": "vegetable oil, for frying"
+      }
+    ],
+    "steps": [
+      "Sprinkle the pork with salt and pepper; flour lightly.D ip the pork in beaten egg and roll in panko bread crumbs. Fry the cutlets in 320F oil for a few minutes; turn and fry a few more minutes.",
+      "Drain on a paper towel."
+    ],
+    "reason": "On a clear day in late autumn, a warm, freshly fried tonkatsu provides a wonderfully satisfying and crispy dinner that is a staple of Japanese home cooking.",
+    "recommendationReason": "On a clear day in late autumn, a warm, freshly fried tonkatsu provides a wonderfully satisfying and crispy dinner that is a staple of Japanese home cooking.",
+    "recommendationSource": "internet-ai",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [
+      {
+        "title": "Spoonacular",
+        "url": "http://www.foodista.com/recipe/7KJHTC5T/tonkatsu",
+        "type": "recipe-api"
+      }
+    ],
+    "recipeProvider": "Spoonacular",
+    "recipeVerified": true,
+    "discoveredAt": "2026-11-16T12:44:48.385Z"
+  },
+  {
+    "id": "discovered-20261116-42757461206e",
+    "name": "Buta no Shogayaki (Pork Ginger)",
+    "nameJa": "豚の生姜焼き",
+    "description": "Thinly sliced pork loin pan-fried in a savory, aromatic ginger and soy sauce glaze, served with shredded raw cabbage and steamed white rice.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "cloudy"
+    ],
+    "minutes": 20,
+    "calories": 550,
+    "budget": 650,
+    "difficulty": "Easy",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Buta_Shogayaki_%28552572937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageMetadata": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Buta_Shogayaki_%28552572937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Buta_Shogayaki_%28552572937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Buta Shogayaki (552572937).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buta_Shogayaki_(552572937).jpg",
+      "author": "David Pursehouse from Kawasaki, Japan",
+      "license": "CC BY 2.0",
+      "attribution": "true",
+      "source": "Wikimedia Commons"
+    },
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Pork loin slices (thinly sliced)",
+        "amount": "200g"
+      },
+      {
+        "name": "Grated ginger",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Mirin",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Sake",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Vegetable oil",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Cabbage (shredded)",
+        "amount": "100g"
+      }
+    ],
+    "steps": [
+      "In a small bowl, mix together the grated ginger, soy sauce, mirin, sake, and sugar to make the sauce.",
+      "Heat the vegetable oil in a skillet over medium-high heat.",
+      "Add the pork slices and cook until they begin to change color.",
+      "Pour the sauce over the pork, stirring quickly to coat the meat evenly.",
+      "Cook until the sauce reduces slightly and coats the pork with a glossy glaze.",
+      "Serve hot alongside a generous mound of shredded raw cabbage."
+    ],
+    "reason": "On a cool, cloudy 15-degree November evening, the warm and zesty aroma of ginger in this classic Japanese comfort dish is deeply comforting and revitalizes the appetite.",
+    "recommendationReason": "On a cool, cloudy 15-degree November evening, the warm and zesty aroma of ginger in this classic Japanese comfort dish is deeply comforting and revitalizes the appetite.",
+    "recommendationSource": "internet-ai",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "AI suggestion (unverified)",
+    "recipeVerified": false,
+    "discoveredAt": "2026-11-16T07:34:15.233Z"
+  },
+  {
+    "id": "discovered-20261116-4d69736f204e",
+    "name": "Miso Nikomi Udon",
+    "nameJa": "味噌煮込みうどん",
+    "description": "A hearty Nagoya specialty consisting of thick udon noodles simmered in a rich, earthy hatcho miso broth with chicken, mushrooms, and a raw egg on top.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "weather": [
+      "clear"
+    ],
+    "minutes": 35,
+    "calories": 620,
+    "budget": 950,
+    "difficulty": "Easy",
+    "image": "",
+    "imageMetadata": null,
+    "emoji": "🍽️",
+    "ingredients": [
+      {
+        "name": "Udon noodles (dried or fresh, preferably firm)",
+        "amount": "2 portions"
+      },
+      {
+        "name": "Hatcho miso (or dark red miso)",
+        "amount": "3 tbsp"
+      },
+      {
+        "name": "Dashi broth",
+        "amount": "600 ml"
+      },
+      {
+        "name": "Chicken thigh, bite-sized",
+        "amount": "100 g"
+      },
+      {
+        "name": "Shiitake mushrooms, sliced",
+        "amount": "2 pieces"
+      },
+      {
+        "name": "Green onion or leek, diagonally sliced",
+        "amount": "1 stalk"
+      },
+      {
+        "name": "Aburaage (fried tofu pouch), sliced",
+        "amount": "1 piece"
+      },
+      {
+        "name": "Eggs",
+        "amount": "2"
+      }
+    ],
+    "steps": [
+      "Prepare the dashi broth in a Donabe (clay pot) or a regular saucepan and bring to a gentle boil.",
+      "Add the chicken thigh and shiitake mushrooms, simmering for about 5 minutes until the chicken is cooked through.",
+      "Dissolve the hatcho miso into the broth, stirring well until fully incorporated.",
+      "Add the udon noodles and aburaage directly into the simmering soup.",
+      "Top with sliced green onions and crack an egg into the center of the pot.",
+      "Cover with a lid and simmer on medium heat for the cooking time specified on the udon noodles, usually 8 to 10 minutes.",
+      "Serve directly from the pot while piping hot."
+    ],
+    "reason": "With the temperature at a crisp 13.4 C on a clear November evening, this bubbling hot, deeply warming noodle soup is the ultimate comfort food for students.",
+    "recommendationReason": "With the temperature at a crisp 13.4 C on a clear November evening, this bubbling hot, deeply warming noodle soup is the ultimate comfort food for students.",
+    "recommendationSource": "internet-ai",
+    "aiProvider": "gemini",
+    "aiModel": "gemini-3.5-flash-lite",
+    "discoverySources": [],
+    "recipeProvider": "AI suggestion (unverified)",
+    "recipeVerified": false,
+    "discoveredAt": "2026-11-16T12:47:19.734Z"
+  }
+]
